@@ -138,28 +138,24 @@
         <div class="impact-card">
           <p class="impact-number">2.6×</p>
           <p class="impact-label">More People Reached</p>
-          <p class="impact-desc">Expanded reach from 89,150 to 232,590 people — a 160% growth — enabling more communities to access essential services.</p>
+          <p class="impact-desc">Beneficiaries grew from 89,150 to 232,590, enabling more communities to access essential SRH services.</p>
         </div>
         <div class="impact-card">
-          <p class="impact-number">≈3.07×</p>
+          <p class="impact-number">≈3.1×</p>
           <p class="impact-label">More Health Workers Trained</p>
-          <p class="impact-desc">Training grew from 178 to 546 frontline health workers now delivering SRH services across clinics, health posts, and outreach programs.</p>
+          <p class="impact-desc">Trained 368 new health workers, strengthening frontline SRH capacity and expanding service delivery across clinics, health posts, and outreach programs.</p>
         </div>
         <div class="impact-card">
-          <p class="impact-number">≈4.28×</p>
-          <p class="impact-label">Follow-On Funding &amp; In-Kind Support</p>
-          <p class="impact-desc">For every $1 invested, ventures unlocked ~$4.28 in follow-on funding and in-kind support — $571,736 in cash and $712,829 in-kind beyond $300,000 in grants.</p>
+          <p class="impact-number">$1.28M</p>
+          <p class="impact-label">In Cash & In-Kind Support Secured</p>
+          <p class="impact-desc">Ventures secured $571,736 in cash and $712,829 in in-kind support, unlocking $4.28 for every $1 invested in them by the programme.</p>
         </div>
         <div class="impact-card">
           <p class="impact-number">≈2×</p>
           <p class="impact-label">More Jobs Created</p>
-          <p class="impact-desc">96 new jobs created — growing from 93 to 189 — a 103% increase across skilled and unskilled roles.</p>
+          <p class="impact-desc">Supported ventures hired 96 new employees, across both skilled and unskilled roles.</p>
         </div>
-        <div class="impact-card">
-          <p class="impact-number">≈1.9×</p>
-          <p class="impact-label">Revenue Growth</p>
-          <p class="impact-desc">Average monthly revenue nearly doubled from $3,300 to $6,500 — a 97% increase — driven by strengthened B2C and B2B business models.</p>
-        </div>
+       
       </div>
     </div>
 
