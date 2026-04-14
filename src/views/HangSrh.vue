@@ -124,7 +124,7 @@
     </div>
 
     <!-- ===== SECTION 5: SIGNALS OF IMPACT ===== -->
-    <div class="px-6 lg:px-24 mx-auto w-full mt-24 mb-16 max-w-[1200px]">
+    <div class="px-6 lg:px-24 mx-auto w-full mt-24 mb-16 ">
       <div class="text-center mb-4">
         <p class="text-tangerine font-gramatika text-sm lg:text-base uppercase tracking-widest font-semibold">Cohort 2 Top 10 Ventures</p>
         <h2 class="font-rockinsoda text-navy text-4xl lg:text-6xl mt-2">Signals of Impact</h2>
@@ -134,7 +134,7 @@
         to meaningful scale, expanding their reach and strengthening frontline capabilities across their communities.
       </p>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="impact-card">
           <p class="impact-number">2.6×</p>
           <p class="impact-label">More People Reached</p>
