@@ -24,7 +24,7 @@
 
         <ul class="mt-16 space-y-4">
           <li><router-link to="/" class="text-white block hover:text-gray-300" @click="toggleMenu">Hanga Pitch</router-link></li>
-          <li><router-link to="/cohort" class="text-white block hover:text-gray-300" @click="toggleMenu">Our 2024 cohort</router-link></li>
+          <!-- <li><router-link to="/cohort" class="text-white block hover:text-gray-300" @click="toggleMenu">Our 2024 cohort</router-link></li> -->
           <li><router-link to="/srh-faq" class="text-white block hover:text-gray-300" @click="toggleMenu">FAQ</router-link></li>
           <!-- <li>  <button
             :class="[navBg?'text-white':'text-navy',' font-gramatika text-white text-md font-semibold ']">
@@ -47,9 +47,9 @@
         <li  :class="navBg ? 'text-white' : 'text-navy font-gramatika font-semibold underline-animation'" >
           <router-link to="/">Hanga Pitch</router-link>
         </li>
-        <li  :class="navBg ? 'text-white' : 'text-navy font-gramatika font-semibold underline-animation'" >
+        <!-- <li  :class="navBg ? 'text-white' : 'text-navy font-gramatika font-semibold underline-animation'" >
           <router-link to="/cohort">Our 2024 Cohort</router-link>
-        </li>
+        </li> -->
         <li  :class="navBg ? 'text-white' : 'text-navy font-gramatika font-semibold underline-animation'">
           <router-link to="/srh-faq">FAQ</router-link>
         </li> 

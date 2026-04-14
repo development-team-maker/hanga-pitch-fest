@@ -4,7 +4,7 @@
       <div v-if="startupVent" class=" -mt-6 flex flex-col mt-4 lg:flex-row items-center justify-center p-4 lg:p-10 space-y-10 lg:space-y-0 lg:space-x-20" >
         <div class="w-full lg:w-[90vh] space-y-8 lg:space-y-12">
   
-         <router-link :to="{ path: '/cohort', hash:'#startupVentDiv' ,}">
+         <router-link :to="{ path: '/srh', hash:'#startupVentDiv' ,}">
             <div class="flex space-x-4 mt-16 items-center justify-center lg:justify-start">
               <img src="../assets/Group 22.png" alt="Back to startupVents" class="h-8 w-8 lg:h-12 lg:w-12" />
               <a href="" @click="goBackToFilteredList" class="text-white font-gramatika -mt-4 text-sm lg:text-lg">Back to ventures</a>
