@@ -246,8 +246,7 @@
                       identify and support Rwandan innovators,
                       helping them turn ideas into scalable
                       solutions. And this is what we witness today,
-                      f
-                      ive years later. Hanga has grown into a
+                      five years later. Hanga has grown into a
                       national initiative that is driving Rwanda’s
                       innovation ecosystem. Our special thanks go
                       to MINICT, AGGPR, the Norrsken
@@ -275,19 +274,9 @@
                     I believe the best way to predict the future of Rwanda and Africa is to let young people build it
                     one banana stem at a time, one smart insole at a time, one grain silo, one ambulance ride, one
                     hospital at a time. This shows that the future is crowded with good ideas, and I sincerely hope
-                    that is exactly what it will be. To our startups, congratulations. To our partners, let’s do I
-                    believe the best way to predict the future of Rwanda and Africa is to let young people build it one
-                    banana stem at a time, one smart insole at a
-                    time, one grain silo, one ambulance ride, one hospital at a time. This shows that the future is
-                    crowded with good ideas, and I sincerely hope
-                    that is exactly what it will be. To our startups,
-                    congratulations. To our partners, let’s do even
-                    bigger, bolder, and more intentionally. To my
-                    fellow policymakers, let’s ensure our policies and
-                    budgets match the ambition we see in this room.even
-                    bigger, bolder, and more intentionally. To my
-                    fellow policymakers, let’s ensure our policies and
-                    budgets match the ambition we see in this room.
+                    that is exactly what it will be. To our startups, congratulations. To our partners, let’s do
+                    even bigger, bolder, and more intentionally. To my fellow policymakers, let’s ensure our
+                    policies and budgets match the ambition we see in this room.
                   </p>
                   <div class="flex space-x-2 ml-2">
                     <hr class="w-[50px] border-2 mt-2">
