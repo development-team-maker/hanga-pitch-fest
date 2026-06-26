@@ -69,6 +69,7 @@
         <div class="flex justify-center lg:ml-auto lg:justify-end">
           <select v-model="selectedYear"
             class=" mt-4 lg:mt-0 w-30 max-w-xs bg-white ring-1 ring-lightTangerine outline-none p-2 px-4">
+            <option value="2025">2025</option>
             <option value="2024">2024</option>
             <option value="2023">2023</option>
             <option value="2022">2022</option>
@@ -81,20 +82,22 @@
 
     <div class="grid grid-cols-2 mr-4 ml-4 lg:ml-0 lg:mr-12 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5  mt-6 ">
       <ul v-for="startup in filteredStartups" :key="startup.name"
-        class=" border border-lightTangerine  p-4  h-[28vh]  ">
-        <div class="flex items-center justify-center">
-          <li>
+        class=" border border-lightTangerine  p-4 min-h-[190px]  ">
+        <div class="flex h-full items-center justify-center">
+          <li class="w-full">
             <router-link :to="{
               name: 'DescPage',
               params: { name: encodeURIComponent(startup.name) },
               query: { category: selectedCategory, year: selectedYear }
-            }">
+            }" class="startup-card-link">
               <transition name="fade-slide-up" appear v-if="isVisible">
-                <img :src="startup.logo" alt=" No Logo" class="w-full h-12 mt-6  mb-4" />
+                <div class="startup-logo-box mt-2 mb-4">
+                  <img :src="startup.logo" alt=" No Logo" class="startup-logo" />
+                </div>
               </transition>
 
               <transition name="fade-slide-right" appear v-if="isVisible">
-                <h3 class="text-lg text-center font-gramatika text-navy text-lg mt-4 ">{{ startup.name }}
+                <h3 class="text-center font-gramatika text-navy text-base sm:text-lg mt-2 leading-tight break-words">{{ startup.name }}
                 </h3>
               </transition>
 
@@ -289,8 +292,55 @@ export default {
         { name: 'Skylens Rwanda Ltd', category: 'Other' },
         { name: 'Vision Bot Ltd', category: 'Health', year: 2024, logo: require('../assets/2024-startups/2024-startups/vizionbot.png') },
         { name: 'AITS', category: 'Health', year: 2024 },
+
+        // startups 2025............
+        { name: 'AgroTAG Ltd', category: 'Agriculture', year: 2025, logo: require('../assets/2025-startups/afrotag.png')},
+        { name: 'Smart Garage', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/smart-garage.png')},
+        { name: 'BAHO NurseBot', category: 'Health', year: 2025 , logo: require('../assets/2025-startups/baho-nurse-bot.png')},
+        { name: 'AXK INSURANCE', category: 'Fintech', year: 2025 , logo: require('../assets/2025-startups/axk.png') },
+        { name: 'Health Master', category: 'Health', year: 2025 , logo: require('../assets/2025-startups/health-master.png') },
+        { name: 'NEEM company limited', category: 'Health', year: 2025 , logo: require('../assets/2025-startups/neem.png')},
+        { name: 'Non_biodegradable energy Ltd', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/non-biodegradable.png')},
+        { name: 'Ambucycle Ltd', category: 'Health', year: 2025 , logo: require('../assets/2025-startups/ambucycle.png')},
+        { name: 'Soko by Clasona', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/clasona.png')},
+        { name: 'All Greens', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/all-green.png')},
+        { name: 'DURABLOC ECO SYSTEMS', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/durabloc.png')},
+        { name: 'Examira Group Ltd', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/examira.png')},
+        { name: 'SMART SCHOOL RWANDA', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/smart-school.png')},
+        { name: 'ePOBox powered by MPost', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/afrotag.png')},
+        { name: 'Sky360 Real Estate Solutions', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/afrotag.png')},
+        { name: 'RE-BANATEX', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/rebanatex.png')},
+        { name: 'Agrodiol ltd', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/agrodiol.png')},
+        { name: 'Eshuri Limited', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/eshuri.png')},
+        { name: 'DI-FARM', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/difarm.png')},
+        { name: 'Greenri', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/greenri.png')},
+        { name: 'Legacy of Rwanda', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/afrotag.png') },
+        { name: 'ZaZu Manufacturing LTD', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/zazu.png')},
+        { name: 'POWER EASY', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/afrotag.png')},
+        { name: 'Baza Analytics', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/baza.png')},
+        { name: 'Digital Realm Entertainment', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/realm.png')},
+        { name: 'ECOCAPTURE SOLUTIONS LTD', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/ecocapture.png')},
+        { name: 'Wekraft Ltd', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/wekraft.png') },
+        { name: 'CrediTrack Ltd', category: 'Fintech', year: 2025 , logo: require('../assets/2025-startups/credi-track.png') },
+        { name: 'HOME OF GOOD SERVICE LTD', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/hgs.png')},
+        { name: 'WazoPlus.com', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/wazo-plus.png')},
+        { name: 'Pickovo', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/pickovo.png')},
+        { name: 'Sentra', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/sentra.png')},
+        { name: 'BAM AGRO-VET COMPANY LTD', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/bam.png')},
+        { name: 'FEED PLANT COMPANY LTD', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/feed-plant.png')},
+        { name: 'Gerayo App', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/gerayo.png')},
+        { name: 'Ampere Vision Rwanda', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/ampere-vision.png')},
+        { name: 'Pebla', category: 'Fintech', year: 2025 , logo: require('../assets/2025-startups/pebla.png')},
+        { name: 'KESHO AFRICA', category: 'Fintech', year: 2025 , logo: require('../assets/2025-startups/kesho.png')},
+        { name: 'Krono Labs', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/kronos.png')},
+        { name: 'Kaascan', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/kaascan.png')},
+        { name: 'NABSIL Grain Bank Ltd.', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/nabsil.png')},
+        { name: 'Hiba', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/hiba.png')},
+        { name: 'INGOGA TECHNOLOGIES', category: 'Health', year: 2025 , logo: require('../assets/2025-startups/ingoga.png')},
+        { name: 'Insyt AI', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/insyt.png') },
+        { name: 'WeSperr', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/wesperr.png')},
       ],
-      selectedYear: '2024',
+      selectedYear: '2025',
       selectedCategory: 'ALL',
       isVisible: false
     };
@@ -342,6 +392,31 @@ export default {
 </script>
 
 <style>
+.startup-card-link {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+  text-align: center;
+  width: 100%;
+}
+
+.startup-logo {
+  height: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+.startup-logo-box {
+  align-items: center;
+  display: flex;
+  height: 72px;
+  justify-content: center;
+  max-width: 150px;
+  width: 100%;
+}
+
 .fade-in {
   opacity: 0;
   transition: opacity 1.2s ease-in-out;

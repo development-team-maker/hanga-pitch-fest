@@ -1411,7 +1411,8 @@
             founded:'2021',
             contact:'[',
             team:'Adrien Biziyaremye',
-            category: 'Health',logo: require('../src/assets/2024-startups/2024-startups/vizionbot-white.png'),
+            category: 'Health',
+            logo: require('../src/assets/2024-startups/2024-startups/vizionbot-white.png'),
             link:'https://www.linkedin.com/feed/update/urn:li:activity:7254979300100034561/'
 
         },
@@ -1425,13 +1426,500 @@
             link:'-'
 
         },
-        
-        
-
-
-
-
-
-
+        {
+            name: 'AgroTAG Ltd',
+            description: 'AgroTAG revolutionizes cattle farming through our comprehensive AI-powered smart ear tags and collar system that provides real-time livestock health monitoring and data-driven farm management. Our smart ear tags and collars continuously collect vital health data including temperature, movement patterns, feeding behavior, and location coordinates. This information is sent to our cloud-based AI platform at agrotag.rw, where advanced algorithms analyze the data to detect early signs of disease, stress, or abnormal behavior before visible symptoms appear. The platform delivers three critical capabilities:\n\n1. Early Disease Detection: AI algorithms identify health anomalies 48-72 hours before traditional observation methods, enabling preventive treatment that saves lives and increases productivity by up to 85%.\n\n2. Anti-Theft Protection: Real-time GPS tracking with geofencing alerts farmers immediately when livestock move beyond designated boundaries, dramatically reducing loss.\n\n3. Optimized Farm Management: Comprehensive analytics track feeding patterns, reproductive cycles, growth rates, and grazing behavior, empowering farmers to make data-driven decisions.\n\nOur user-friendly dashboard provides farmers, veterinarians, and administrators with actionable insights through mobile and web interfaces. The system includes automatic reminders for medication tracking, appointment scheduling, and financial analytics. Designed for accessibility, our solution is affordable for smallholder farmers while scalable for commercial operations. With enhanced high capacity batteries and weatherproof casing, AgroTAG tags operate reliably in harsh African conditions. AgroTAG democratizes precision farming technology, transforming livestock management from reactive to proactive, ensuring healthier animals, higher profits, and food security for local communities.',
+            founded: '2025',
+            contact: 'boyumvuhore@gmail.com / 0782946444',
+            team: 'YUMVUHORE Jean Bosco',
+            category: 'Agriculture',
+            logo: require('../src/assets/2025-startups/afrotag-white.png'),
+            year: 2025,
+            link: 'https://agrotag.rw/'
+        },
+        {
+            name: 'Smart Garage',
+            description: 'Smart Garage is a digital automotive solution that combines remote car diagnostics, predictive maintenance, and AI-powered customer support tailored to hybrid and electric vehicles. The system uses AI to analyze data from the vehicle and predict potential issues especially battery degradation, motor performance, and electronic system faults common in EVs. Through our mobile app, users can request a virtual car diagnosis powered by smart tools like the Launch X431 scanner and ELM OBDs, which connects with our expert mechanics. Our bilingual AI assistant available in both Kinyarwanda and English guides users in understanding car problems and offers basic advice instantly. Users receive a diagnostic report and a tailored repair recommendation within the app. They can then choose to be connected to trusted, verified garages or mobile mechanics.',
+            founded: '2025',
+            contact: 'ihame.lievin@gmail.com / 0783629499',
+            team: 'ihame manirambona lievin',
+            category: 'Other',
+            logo: require('../src/assets/2025-startups/smart-garage-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'BAHO NurseBot',
+            description: 'Inspired by those challenges and the need for sustainable solution, we manufacture BAHO NurseBots, the solar powered robots being deployed in Hospitals, public areas, screening and reporting NCDs vital signs, empowering Individuals to monitor / know their health status in under 60 seconds with user friendly features for unskilled communities and people with disability while sharing mass screening data to health care institutions, to make informed decisions for early intervention.',
+            founded: '2025',
+            contact: 'bahonursebot@gmail.com / 0788810671',
+            team: 'Claude IRANKUNDA',
+            category: 'Health',
+            logo: require('../src/assets/2025-startups/baho-nurse-bot-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'AXK INSURANCE',
+            description: 'AXK Insurance is a decentralized insurance infrastructure that enables hospitals, insurers, and government health schemes to process claims in real time, with built-in fraud detection and cross-border interoperability. Instead of building another insurance product, AXK acts as a neutral protocol like Visa or SWIFT but for healthcare claims. It allows any insurer, hospital, or government blockchain system where claims are verified, scored by AI (via ANHUR AI), and settled instantly in stablecoins through AXK Omni. Hospitals get paid within seconds. Insurers reduce fraud and admin costs. Governments gain full visibility and control. The protocol uses Chainlink CCIP to support cross-chain messaging and stablecoin payouts across networks like Ethereum, Lisk, and Celo ensuring compatibility across digital wallets. AXK is already tailored for emerging market realities, with offline onboarding, identity integrations, and support for local healthcare workflows. It is also open infrastructure that any insurers and national health authorities can integrate without losing sovereignty or control. In Rwanda, AXK Insurance can directly support institutions like RSSB and RAMA by automating claims, reducing fraud, and increasing access to coverage especially for vulnerable populations. By building trust into the infrastructure layer of healthcare finance, AXK Insurance aims to unlock a more equitable, efficient, and borderless insurance system for Africa.',
+            founded: '2025',
+            contact: 'o.jesse1@alustudent.com / +250782650383',
+            team: 'Oghenetejiri Jesse',
+            category: 'Fintech',
+             logo: require('../src/assets/2025-startups/axk-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Health Master',
+            description: 'Health Master is an e-health platform that addresses the serious problem of low drug adherence, unsafe prescribing, and fragmented patient care. For patients, Health Master is a user-friendly mobile app that offers timely reminders to take medications, allowing users to use medication correctly. The application contains medication history for continuity of care, monitor their rate of adherence, and send refill reminders when a patient is due. An AI integrated drug interaction monitoring system identifies harmful interactions before a prescription is filled, avoiding drug-related adverse events without allowing one to slip through the cracks. It allows patients to browse for trustworthy drug information, for example, how the medicines work, the possible side effects, contraindications, and recognize possible drug interactions when adding new medications. Patients can monitor their symptoms, receive health tips, and learn more about and control their conditions. For doctors and pharmacists, Health Master offers a secure web app with answers to assist in improving decision-making and patient safety while saving time. By bridging the gap between patients, physicians, and pharmacists, Health Master forges a seamless pattern of care that enhances treatment outcomes, retention of care, and overall efficiency.',
+            founded: '2025',
+            contact: 'irene.dushime@healthmasterco.com / +250789399765',
+            team: 'Irene Dushime Uwineza',
+            category: 'Health',
+             logo: require('../src/assets/2025-startups/health-master-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'NEEM company limited',
+            description: 'To address this pressing public health concern, smart insoles offer a promising Internet of Things (IoT)-based solution. These innovative devices are integrated with pressure sensors to identify pressure distribution points, temperature sensors to monitor signs of inflammation, and SpO2 sensors to measure blood oxygen levels. Designed for continuous, real-time health monitoring, the insoles are also comfortable, waterproof, and cost-effective. By enabling early detection and management of diabetes-related complications, they provide an effective way to improve the quality of life for users.',
+            founded: '2025',
+            contact: 'n.rukundograce3@gmail.com / +250785369814',
+            team: 'NYIRARUKUNDO Grace',
+            category: 'Health',
+             logo: require('../src/assets/2025-startups/neem-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Non_biodegradable energy Ltd',
+            description: 'Our project offers an innovative, low-cost, and sustainable solution to the twin challenges of non-biodegradable waste and access to clean cooking fuel. We convert plastic waste into a semisolid wax that serves as a safe and efficient cooking fuel. At the same time, we generate hydrogen gas from waste aluminum foil through a chemical reaction with sodium hydroxide and water. This hydrogen is used as a clean heat source for the pyrolysis process, eliminating the need for external fossil fuel energy. In addition to using hydrogen internally, we plan to compress and sell the excess hydrogen gas to industries and other sectors that require clean energy for operations, providing an additional revenue stream and expanding the impact of my waste-to-energy model. To maximize the value of the wax fuel, we are developing a custom-designed stove optimized for wax combustion. This stove is engineered to provide high thermal efficiency and safe operation, making it competitive with conventional LPG stoves in both performance and cost. By transforming plastic and aluminum waste into valuable energy products, our project promotes clean cooking, industrial decarbonization, and environmental sustainability.',
+            founded: '2025',
+            contact: 'emmanuelidufitimana333@gmail.com / 0793296665',
+            team: 'dufitimana emmanuel',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/non-biodegradable-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Ambucycle Ltd',
+            description: 'Ambucycle is building a comprehensive digital emergency response platform designed to make lifesaving help just one button away. Ambucycle addresses the critical challenge of prolonged response times in emergencies that result in preventable deaths. Our solution combines specially equipped motorcycles operated by trained healthcare professionals with a connecting mobile platform. Our mission is to reduce emergency response times to meet the WHO standard of 8 minutes. These healthcare professionals carry essential lifesaving kits to provide immediate critical care to patients before ambulances arrive. Ambucycle is tech enabled. The Ambucycle application enables: Quick dispatch of our motorcycle responders to patient locations, locates patients who are in need accurately, connects to ambulances, and shows information about nearby hospitals and their available services. By positioning healthcare professionals to arrive first at the scene, Ambucycle ensures that patients receive life-saving care during the critical window before conventional ambulances can reach them. The tech is what contributes to the swiftness of it all. Once on the scene, the Ambucycle responder provides immediate stabilization whether it\'s stopping bleeding, performing CPR, or managing trauma while the platform dispatches the nearest ambulance to evacuate patients if necessary to the appropriate health facility for admission, ensuring that the receiving hospital is prepared for the patient\'s arrival. By combining digital technology with a physical network of motorbike-based emergency responders, Ambucycle is working to redefine pre-hospital care.',
+            founded: '2025',
+            contact: 'lozaadmassu4@gmail.com / +250794560831',
+            team: 'Loza Admassu',
+            category: 'Health',
+             logo: require('../src/assets/2025-startups/ambucyle-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Soko by Clasona',
+            description: 'Soko by Clasona is an end-to-end platform comprising three core offerings:\n\n1. Soko Online Marketplace: An exclusively African-products digital platform enabling African physical stores to easily sell their products to customers across the world (including Rwanda and the US).\n\n2. Streamlined Smart Shipping: We\'re partnering with shipping companies like Freight Africa, Uber, USPS, FedEx, etc. integrating their APIs to simplify the entire shipping process. By aggregating shipments from African suppliers, we significantly cut costs for store owners.\n\n3. Full-Stack Trusted Supply Chain: Our platform powers the complete journey from African manufacturers/suppliers to US store owners and finally to the end customer. We partner with African suppliers to ensure reliable, high-quality, and affordable products.',
+            founded: '2025',
+            contact: 'clasona.us@gmail.com / 0783711342',
+            team: 'Yves Semana Gisubizo',
+            category: 'Software Development',
+             logo: require('../src/assets/2025-startups/clasona-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'All Greens',
+            description: 'All Greens provides a comprehensive, inclusive agritech solution that addresses the core challenges faced by Rwandan smallholder farmers through the Eza App and a toll-free call center. The Eza App is a digital platform that offers training modules in local languages, access to a verified pool of seasonal laborers, and direct market linkage through All Greens produce stores. For farmers without smartphones or internet access, our toll-free call center delivers the same services, training, and consultancy.',
+            founded: '2025',
+            contact: 'lydie28m@gmail.com / 0780508857',
+            team: 'Lydia Murekatete',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/all-green-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'DURABLOC ECO SYSTEMS',
+            description: 'At DURABLOC ECO SYSTEMS, we present a groundbreaking solution to Rwanda\'s dual challenge of plastic waste and material scarcity. We collect discarded plastics and process them through a proprietary process utilizing sand and custom-built machinery into high-quality, versatile eco-blocks. Each block comprises at least 60% recycled plastic by mass. Our innovative eco-blocks offer unparalleled advantages: they are 20% more affordable than traditional options and significantly more durable. They can be used as paving blocks, pavers, or specifically designed to interlock for rapid assembly, providing flexibility for diverse construction needs while often reducing the overall need for excessive cement. Customizable in size and weight, our eco-blocks are ideal for creating affordable housing and robust infrastructure. Our production method is inherently sustainable: it\'s low-cost, locally adaptable, and directly combats environmental degradation by diverting massive volumes of plastic waste from landfills and incinerators. Each eco-block repurposes waste, reducing the strain on natural resources depleted by conventional material production and contributing to Rwanda\'s ambitious 40% recycling target by 2030. By delivering customizable, eco-friendly, and durable building materials, DURABLOC ECO SYSTEMS meets the urgent demand for affordable housing (5.5 million units needed) and champions a vital circular economy. We provide a practical, scalable solution that transforms waste into value, fostering environmental protection, economic development, and sustainable urban growth.',
+            founded: '2025',
+            contact: 'durablocecosystems@gmail.com / 0781164220',
+            team: 'PACIFIQUE NIYONZIMA',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/durabloc-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Examira Group Ltd',
+            description: 'Our solution is Examira, a digital learning platform that bridges the language and resource gap by offering science lessons and past paper walkthroughs in Kinyarwanda as well as local languages. Launched on YouTube, Examira already provides curriculum-aligned video content in Mathematics, Physics, Chemistry, and Biology, designed specifically to help students understand complex topics in a familiar language. What makes Examira unique is its focus on video-based learning, which is more engaging and accessible for students, especially those with limited literacy in English. The platform breaks down past national exam papers (from NESA) question-by-question, teaching not just what the correct answers are, but why—a method proven to improve long-term retention and critical thinking. Since launching in early 2025, we have produced over 10 educational videos and gained 600+ subscribers. Feedback from both students and teachers has been overwhelming, with many praising the clarity, language accessibility, and usefulness of the past paper solutions. We now aim to scale Examira into a full e-learning platform (website and mobile app), offering structured learning pathways, interactive quizzes, and downloadable practice papers for students from Primary 4 to Advanced Level (S6). With Examira, learning science becomes easier, more engaging, and more inclusive, helping to reduce academic failure and build a stronger future workforce in STEM.',
+            founded: '2025',
+            contact: 'ihirwev4@gmail.com / 0783586666',
+            team: 'Valentine IHIRWE',
+            category: 'Education',
+             logo: require('../src/assets/2025-startups/examira-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'SMART SCHOOL RWANDA',
+            description: 'Smart School Rwanda is an innovative educational platform designed to streamline school operations and enhance student learning outcomes. Our platform provides a one-stop resource for Rwandan students and professionals to access high-quality study materials for different careers, as well as job-oriented courses. We integrate interactive tools, practice tests, and personalized revision plans to enhance learning outcomes and efficiency in study and work.',
+            founded: '2025',
+            contact: 'smartschoolrwanda@gmail.com / 0781212252',
+            team: 'SMART SCHOOL RWANDA',
+            category: 'Education',
+             logo: require('../src/assets/2025-startups/smart-school-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'ePOBox powered by MPost',
+            description: 'MPost is an innovative patented addressing solution that converts mobile numbers into digital addresses, ensuring accurate and efficient mail and parcel delivery for individuals and businesses. Unlike generic educational resources, our platform is specifically designed for the Rwandan context, ensuring relevance and alignment with local customs and logistics systems. We help companies improve efficiency and effectiveness within their organizations by simplifying delivery systems.',
+            founded: '2025',
+            contact: 'twahirmohamed@gmail.com / 0791954939',
+            team: 'twahir mohamed',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/epobox-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Sky360 Real Estate Solutions',
+            description: 'Our solution is a comprehensive, drone-powered real estate platform that revolutionizes property inspection, verification, and marketing. We use drones to perform high-resolution aerial surveys, capture detailed images and videos, and create immersive 360-degree virtual tours of properties. These drone inspections enable remote, accurate assessment of property conditions, land boundaries, and neighborhood features. For sellers and agents, our platform offers visually striking marketing content that helps in KYC for banks and insurance companies.',
+            founded: '2025',
+            contact: 'grerwanda@gmail.com / 250782996081',
+            team: 'GRE',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/afrotag-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'RE-BANATEX',
+            description: 'Re-banatex converts discarded banana stem waste into eco-friendly textiles used in clothing and bags. We have developed a localized mechanical process that extracts fibers from banana stems, which is then spun, woven, and blended with cotton (typically 70% banana fiber, 30% cotton) to produce soft, breathable, and durable fabrics. These fabrics meet the quality expectations for fashion and accessories while reducing dependence on imported synthetic materials. Our end-to-end value chain from waste collection to fabric production supports local farmers and creates green jobs in Rwanda.',
+            founded: '2025',
+            contact: 'jonathanshauri14@gmail.com / +250793761791',
+            team: 'Shauri Kalibatha Jonathan',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/rebanatex-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Agrodiol ltd',
+            description: 'Agrodiol Ltd is a waste-to-nutrient insect-tech startup that converts food waste and post-harvest losses into organic fertilizer and protein for animal feed formulation. Our startup is focused on transforming food waste into sustainable, protein-rich animal feed to address the rising cost of livestock production. By recycling organic waste using Black Soldier Fly (BSF) technology, we convert it into affordable animal feed and fertilizer. We help small-scale livestock farmers reduce feed costs by 50% through locally produced, BSF-based animal feed made from recycled food waste, which is more sustainable and eco-friendly than conventional soybean or fish meal. Our goal is to expand further, reaching 5,000 small-scale farmers while continuing to promote a circular economy by converting waste into valuable livestock feed.',
+            founded: '2025',
+            contact: 'janviermuhire799@gmail.com / 0787003077',
+            team: 'Janvier Muhire',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/agrodiol-white.png'),
+            year: 2025,
+            link: 'https://www.agrodiol.com'
+        },
+        {
+            name: 'Eshuri Limited',
+            description: 'Our solution is Eshuri Mentorship App, a gamified, AI-powered digital learning platform designed to make education personalized, engaging, and accessible. Eshuri supports personalized learning by adapting to each learner\'s pace and progress, and uses interactive games, quizzes, and animations to enhance engagement and understanding. The platform equips teachers with real-time dashboards, enabling them to monitor learner progress, identify learning gaps, and assign appropriate content.',
+            founded: '2025',
+            contact: 'nadia@datasystems.rw / 0788867992',
+            team: 'Nadia Uwamahoro',
+            category: 'Education',
+             logo: require('../src/assets/2025-startups/eshuri-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'DI-FARM',
+            description: 'Our solution is DI-FARM, a digital livestock management system that combines a wearable electronic device with a centralized digital dashboard to transform traditional farming into data-driven operations. The wearable device is attached to each cow and is equipped with sensors to monitor vital health indicators such as body temperature, movement, activity levels, and heart rate. This enables early detection of diseases, tracking of mobility patterns, and alerts in case of abnormal behavior or theft. On the other side, the system dashboard collects and organizes this data daily. It allows farmers to access real-time reports on animal health, history, and productivity. In addition to health tracking, the platform also includes modules for stock management, employee/workforce records, and consumer or user profiling based on production and supply trends. The system automatically generates financial insights and performance reports, helping farmers maintain accurate farm records and predict their farm\'s financial status. These reports can be shared with banks and financial institutions to support loan applications and access to other services. DI-FARM empowers farmers to make informed decisions, reduce losses, improve productivity, and build trust with stakeholders. It also supports data standardization and provides useful insights for agricultural policy and planning.',
+            founded: '2025',
+            contact: 'billycharmant541@gmail.com / 0780462279',
+            team: 'Billy Charmant Zinaryiza',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/difarm-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Greenri',
+            description: 'I started Greenri because I know what it feels like to work hard and still be invisible. We built a platform that helps young people like I was turn their skills into income they can trust. Greenri is a mobile app where freelancers can show proof of their skills and match with real jobs, and actually get paid for their work safely and on time. Instead of just uploading a résumé, users build something we call a Trust Profile - a simple, honest record of what they\'ve done and what they\'re good at. It helps them stand out especially if they don\'t have fancy degrees or job experience. We also protect both sides: the freelancer and the person hiring them. Clients know they\'re working with real talent. And freelancers know they\'ll actually get paid. It\'s simple: work, earn, grow - without getting ghosted or scammed. We\'re building Greenri to give people a fair shot - a chance to go from overlooked to unstoppable.',
+            founded: '2025',
+            contact: 'rayaniraguha@gmail.com / +250787344888',
+            team: 'Rayan Iraguha',
+            category: 'Software Development',
+             logo: require('../src/assets/2025-startups/greenri-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Legacy of Rwanda',
+            description: 'Legacy of Rwanda is a digital project with three core components:\n\n1. VR Museum: An immersive Virtual Reality museum that brings Rwanda\'s history to life through 3D exhibits of key historical events, such as pre-colonial kingdoms, the 1994 Genocide against the Tutsi, and post-genocide recovery up to Rwanda today. It also features digitized cultural heritage sites and endangered landmarks, and interactive audio-visual storytelling for all learning styles, including neurodiverse learners.\n\n2. Educational PC Game: A story-driven computer game that teaches Rwandan history through quests, dialogue, and decision-making based on real events and figures. Features include historically accurate, age-appropriate levels, built-in curriculum alignment, and teacher resources, with plans to expand into mobile versions for broader access.\n\n3. Bilingual Children\'s Books: Illustrated storybooks in Kinyarwanda and English, available in both print and interactive digital formats. They introduce children to Rwanda\'s culture, heroes, and values, and are designed to be inclusive of children with autism through visual aids, simplified language, and audio narration. Books are distributed locally and to the Rwandan diaspora.',
+            founded: '2025',
+            contact: 'lucgakire@gmail.com / 0789839151',
+            team: 'Gakire Luc',
+            category: 'Education',
+             logo: require('../src/assets/2025-startups/afrotag-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'ZaZu Manufacturing LTD',
+            description: 'ZaZu Manufacturing LTD is a green startup that focuses on eco-friendly recycling solutions. To address this challenge, the goal is to divert textile waste from landfills and transform it into alternative concrete and use it to make eco-friendly products for the construction sector.',
+            founded: '2025',
+            contact: 'brenda.viola@zazumanufacturingltd.com / 0794551312',
+            team: 'Brenda Viola',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/zazu-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'POWER EASY',
+            description: 'To solve the problems caused by entering electricity tokens by hand, this project introduces an automatic system that enters the token number into the meter without manual effort. When someone buys a token, they can send it using a phone message. The system receives the token and then enters the numbers automatically into the meter. This means no one needs to be there to press the buttons. Who benefits:\n\n- People who are not at home can still load the token and keep the power running.\n\n- People with physical disabilities do not need to struggle to press the small buttons.\n\n- It helps to avoid mistakes caused by typing the wrong number.\n\n- It saves time and makes the process simple and quick.\n\n- It prevents power cuts, especially for important things like fridges, lights, or medical machines.\n\nThis system makes electricity easier to manage for everyone and gives peace of mind, knowing that the token can be entered automatically and safely at any time.',
+            founded: '2025',
+            contact: 'enduwayezu95@gmail.com / +250791012347',
+            team: 'NUWAYEZU Eric',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/afrotag-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Baza Analytics',
+            description: 'Baza Analytics is an AI-powered data platform built for African businesses, enabling teams to turn raw, scattered data into clear, actionable insights using natural language. The platform offers custom databases, integrations, and collaborative tools backed by expert support for companies without in-house data teams.',
+            founded: '2025',
+            contact: 'erica@usebaza.com / +19038302156',
+            team: 'Erica Kaze',
+            category: 'Software Development',
+             logo: require('../src/assets/2025-startups/baza-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Digital Realm Entertainment',
+            description: 'We have created an end-to-end gaming ecosystem that makes high-quality games and tools available to African gamers and developers. By fusing Technology and Creative Arts, we provide easy access to gaming with world class quality African-Games, high-quality immersive/gaming experiences & services, and content that reflects their cultural identity and traditional heritage. Our ecosystem supports three customer groups:\n\n1. For users/Gamers & Enthusiasts\n2. For Creators & Developers\n3. For Businesses & Government\n\nKey Products & Services:\n\n>>> Pixel Realm: Africa\'s first and largest digital assets marketplace, with over 350+ beta users.\n\n>>> Pixelforge AI (Launching late Q1 2025): AI-powered content creation tool for African game developers.\n\n>>> Game Development & Publishing: Creating high-quality, culturally relevant African games.\n\n>>> Esports & Community Growth: Expanding gaming culture through tournaments, events, and partnerships.',
+            founded: '2025',
+            contact: 'thomasshiva3@yahoo.com / +16465286916',
+            team: 'Thomas Shiva',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/realm-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'ECOCAPTURE SOLUTIONS LTD',
+            description: 'We provide a localized, scalable carbon capture machine and reuse system tailored for agriculture. Our innovation captures CO2 directly from the air using a low-cost, proprietary method and deploys it into greenhouses to enhance plant growth by up to 50%. After harvest, we collect agricultural waste and convert it into biochar fertilizer using the Kon-Tiki flame curtain kiln. This circular model improves farmer yields, restores soil health, reduces reliance on imported fertilizers, and actively removes CO2 from the atmosphere. It is directly aligned with Rwanda\'s goal of reducing emissions by 38% by 2030 under the Paris Agreement, while also enabling smallholder farmers to increase productivity and earn carbon credits through climate-smart practices.',
+            founded: '2025',
+            contact: 'keviniraguha08@gmail.com / +250781392398',
+            team: 'kevin',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/ecocapture-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Wekraft Ltd',
+            description: 'Our SkillSeed platform is a personalized, AI-powered program that helps learners aged 6-17 discover who they are, what they\'re good at, and where they can thrive. Using a gaming, gamified career quiz, our platform maps a learner\'s strengths, interests, and personality. It then creates a dynamic learner profile similar to what you\'d find in platforms like 16Personalities or Coursera but optimized for African children and contextualized for their age group. Once a learner\'s profile is built, our platform unlocks customized learning pathways with recommended books, videos, games, and practical activities. They can book mentorship sessions, register for industry tours, and even job shadow professionals in real life or virtually. For every paying user, a percentage goes toward supporting access for underserved learners and schools. We also plan to donate refurbished devices and onboard low-resource schools through CSR and NGO partnerships. Our platform is already live and being piloted in Rwanda and in Kenya. It supports real-world exploration, nurtures curiosity, and builds a child\'s confidence in a world where career discovery and self-awareness are often absent from the curriculum. Our SkillSeed platform doesn\'t just prepare children for the future, we prepare the future to be built by our children.',
+            founded: '2025',
+            contact: 'nkumbuye.staphord@jasirifellow.org / +250787161453',
+            team: 'Staphord Nkumbuye',
+            category: 'Education',
+             logo: require('../src/assets/2025-startups/wekraft-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'CrediTrack Ltd',
+            description: 'CrediTrack is a digital FinTech platform designed to formalize and secure Rwanda\'s informal lending sector where 47% of adults remain financially vulnerable. We believe FinTech without borders must leave no one behind. While traditional systems like TransUnion\'s CRB exclude informal borrowers, our platform acts as a smart deterrence system, digitizing handshake-based credit transactions and using borrower data to reduce defaults, restore accountability, and rebuild trust between community lenders and borrowers. Through our mobile-first platform (accessible via App and web), shopkeepers subscribe for 3,000 RFW/year to assess creditworthiness before offering goods on credit. Further, our platform breaks the cycle of \'invisible defaulters\' who exploit trust by interconnecting lenders across regions, sharing borrower credibility scores built from alternative data such as repayment history, transaction records, and community feedback. In early feedback from our market research, 98% of shopkeepers we interviewed expressed interest in such a deterrence system solution for defaulters, enabling microloans and entrepreneurial growth. If 10,000 users halve their defaults, we could prevent millions in losses, keep shops open, and spark youth entrepreneurship, unlocking Rwanda\'s full economic potential. We are not just building software, we\'re building trust, inclusion, and a future where informal lending is safer for all.',
+            founded: '2025',
+            contact: 'emmygihango1@gmail.com / 0788364900',
+            team: 'NSANZIMANA Emmanuel',
+            category: 'Fintech',
+             logo: require('../src/assets/2025-startups/credi-track-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'HOME OF GOOD SERVICE LTD',
+            description: 'We design, manufacture, and distribute affordable, environmentally friendly agricultural equipment tailored to the needs of smallholder farmers to reduce post-harvest losses. We focus on developing tools and storage systems that are durable, cost-effective, and suited to local farming practices. We fabricate hand-operated or low-energy machines for harvesting, sorting, and transporting crops designed to minimize damage during handling. We also produce resilient storage units made from sustainable materials to preserve crops after harvest, especially in areas without cold storage infrastructure. In addition, we develop simple irrigation and water management tools that farmers can assemble and maintain locally to improve productivity and ensure reliable crop flow from field to market. We use locally available materials and production methods, which lowers costs, strengthens the local economy, and simplifies equipment maintenance. We test and refine our tools with feedback from farmers to ensure it meets their practical needs and conditions. Our tools are accessible, sustainable, and scalable. By offering them at affordable prices and establishing a local distribution network, we help farmers increase income and food security. Our solution also supports climate adaptation by reducing the carbon footprint associated with post-harvest losses and inefficient storage.',
+            founded: '2025',
+            contact: 'karemeraelyse@gmail.com / 250784691049',
+            team: 'ELYSE KAREMERA',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/hgs-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'WazoPlus.com',
+            description: 'WazoPlus is creating Africa\'s own professional and business social platform, built from the ground up to serve the continent\'s unique markets and needs. Unlike traditional platforms, WazoPlus combines digital visibility, branding, and business discovery into one unified, localized ecosystem. At its core, WazoPlus provides:\n\n- A dynamic Business Hub where Rwandan and African businesses large and small create structured profiles, post updates, and list their products and services.\n\n- A searchable business directory that enables anyone to easily find and connect with local enterprises, fostering discovery across B2B and B2C sectors.\n\n- A content-first branding platform, allowing businesses to share news, offers, and insights that build trust, attract leads, and grow their audience.\n\nIn addition, WazoPlus offers optional paid content creation services, leveraging our internal creative team to help businesses craft compelling narratives and professional content. What truly sets WazoPlus apart is its interactive marketplace layer: users can actively browse the products and services listed by Rwandan businesses, gaining a rich understanding of what the local economy offers. By combining branding, discoverability, and African-centric design, WazoPlus is solving a deeply rooted digital infrastructure gap.',
+            founded: '2025',
+            contact: 'emile@wazoplus.com / +250795456779',
+            team: 'Emile Munyangabe',
+            category: 'Software Development',
+             logo: require('../src/assets/2025-startups/wazo-plus-white.png'),
+            year: 2025,
+            link: 'https://www.wazoplus.com'
+        },
+        {
+            name: 'Pickovo',
+            description: 'Pickovo is a mobile platform designed to seamlessly connect car owners with vetted, trusted mechanics nearby. Through the app, users can easily search for mechanics based on service type, ratings, and availability. The platform integrates IoT technology to enable real-time diagnostics and tracking of vehicle repairs, ensuring transparency and accuracy. Our app lets you instantly locate nearby vetted repair shops and request roadside assistance with one tap.',
+            founded: '2025',
+            contact: 'pickovo11@gmail.com / +250788217969',
+            team: 'Peace Keza',
+            category: 'Software Development',
+             logo: require('../src/assets/2025-startups/pickovo-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Sentra',
+            description: 'Sentra is a solar-powered, AI-enabled in-field diagnostic device built specifically for smallholder farmers. It detects crop pests, diseases, and soil deficiencies before visible symptoms appear, using edge-based hyperspectral imaging and sensor analytics. The system processes data locally and sends instant, simplified SMS alerts to farmers\' basic mobile phones offering eco-friendly, precision recommendations like the type and dosage of organic fertilizer or biological pest control. We offer the device via a flexible $5/month pay-as-you-go model, or a one-time purchase of $120, eliminating prohibitive upfront costs. Farmers eventually own the system, providing long-term resilience and financial independence. Sentra reduces crop losses by up to 40%, cuts fertilizer misuse by 22%, and boosts yields and farmer incomes while restoring soil health and reducing agricultural emissions. This makes Sentra a vital solution for climate-smart agriculture, food security, and rural development in Rwanda.',
+            founded: '2025',
+            contact: 'kethiakarangwa4@gmail.com / +250788325559',
+            team: 'Kethia Karangwa',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/sentra-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'BAM AGRO-VET COMPANY LTD',
+            description: 'Our solution is the production and distribution of high-quality biochar compost fertilizer designed to address the critical issues of soil degradation, low agricultural productivity, and lack of access to sustainable agricultural inputs. Biochar compost is an innovative and eco-friendly fertilizer made by combining organic waste materials with biochar, a carbon-rich byproduct of pyrolysis. Our solution offers multiple benefits:\n\n1. Improved Soil Fertility and Productivity: Biochar compost replenishes essential nutrients and improves soil structure, leading to increased crop yields and more sustainable farming.\n\n2. Affordable and Accessible Fertilizer: By producing biochar compost locally, we can offer an affordable alternative to expensive chemical fertilizers, making it accessible to smallholders.\n\n3. Climate Change Mitigation: Biochar sequesters carbon in the soil, reducing the carbon footprint of farming practices and promoting climate-resilient agriculture. It acts as a powerful soil conditioner, locking carbon into the soil and helping to mitigate climate change.',
+            founded: '2025',
+            contact: 'bamcompanyltd@gmail.com / 0782465809',
+            team: 'Habaguhirwa Aime Eric Anesta',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/bam-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'FEED PLANT COMPANY LTD',
+            description: 'FEED PLANT COMPANY LTD directly addresses agricultural challenges by producing organic fertilizers and animal feed to support local farmers and cooperatives. Our activities include:\n\n- Producing high-quality liquid and solid biofertilizers made from cow by-products (cow dung, cow urine) and plant extracts, rich in essential macronutrients and micronutrients.\n\n- Improving soil health and reducing soil acidity, boosting crop yields in an environmentally sustainable way.\n\n- Providing farmers with affordable, locally-made organic fertilizers as an alternative to imported or chemical-based options.\n\n- Creating job opportunities and supporting the circular economy by converting agricultural waste into valuable agricultural inputs.',
+            founded: '2025',
+            contact: 'ndagijimanapatrick00@gmail.com / +250786539891',
+            team: 'Patrick NDAGIJIMANA',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/feed-plant-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Gerayo App',
+            description: 'Gerayo is a digital mobility platform that modernizes Rwanda\'s transport system through two core innovations:\n\n- Real-Time Bus Tracking (Kigali): Live GPS tracking of buses/matatus, displayed on a user-friendly app. Features include route maps, arrival times, crowding alerts, and service disruptions, which reduces wait times, optimizes commuter planning, and boosts trust in public transport.\n\n- Online Ticketing (Intercity Travel): End-to-end digital bookings for buses across Rwanda. Features include secure mobile payments (e.g., MoMo, cards), e-tickets, and operator dashboards for revenue tracking, which eliminates cash fraud, cuts queues, and provides data for fleet optimization.\n\nGerayo is designed to align with Rwanda\'s Smart City Agenda (e.g., paperless systems, digital payments) and is scalable to other cities and transport modes (e.g., moto-taxis).',
+            founded: '2025',
+            contact: 'anithauwaa3@gmail.com / 0791116446',
+            team: 'anitha uwaa',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/gerayo-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Ampere Vision Rwanda',
+            description: 'Our solution is an AI-powered agriculture drone designed to perform both irrigation and pesticide spraying in a more efficient, cost-effective, and environmentally friendly manner. Unlike traditional irrigation systems that rely on diesel-powered generators, our drone uses battery power, reducing carbon emissions and environmental harm. It can cover up to 10 hectares in just one hour, significantly increasing efficiency compared to manual labor. Equipped with real-time crop monitoring and machine vision technology, it ensures precise resource use.',
+            founded: '2025',
+            contact: 'muyombanohappy@gmail.com / 0792437462',
+            team: 'Muyombano Happy Axel',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/ampere-vision-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Pebla',
+            description: 'Pebla is a digital solution that allows users to manage and streamline financial transactions across accounts. Pebla solves financial management challenges with an offline AI app that lets users pay, split bills, and get real-time insights across all bank and MoMo accounts using USSD automation in the background, without needing data or multiple apps.',
+            founded: '2025',
+            contact: 'bjmasoperh@gmail.com / +250781103068',
+            team: 'David Masoperh',
+            category: 'Fintech',
+             logo: require('../src/assets/2025-startups/pebla-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'KESHO AFRICA',
+            description: 'KESHO is a digital payment system that transforms everyday transactions into opportunities for financial security. We enable users, especially informal workers and low-income earners, to automatically save a small portion of every transaction toward a personal pension and essential services. Our key features include:\n\n1. Automatic Micro-Savings: Every time a user pays or receives money through KESHO, a small percentage is automatically saved.\n\n2. Pension Building: These micro-savings accumulate into a personal pension fund for long-term security.\n\n3. Health Insurance Support: Users can allocate savings toward paying Mutuelle de Sante (Rwanda\'s community-based health insurance), solving a major pain point and making healthcare accessible.\n\n4. Mobile-First Access: Designed for mobile phones, with or without a smartphone, to reach Rwanda\'s 11.6 million mobile users without requiring complex internet access.\n\nKESHO creates a savings habit without changing spending behavior, making social protection accessible, automatic, and inclusive.',
+            founded: '2025',
+            contact: 'moses.bw12@gmail.com / 0788319999',
+            team: 'Moses Mutabaruka',
+            category: 'Fintech',
+             logo: require('../src/assets/2025-startups/kesho-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Krono Labs',
+            description: 'Krono Labs is a social-first, blockchain-powered platform designed to revolutionize African storytelling by integrating content creation, funding, monetization, and community. To combat underrepresentation and funding gaps, Krono Labs introduces Town Square, a blockchain-backed voting arena where readers use tokens to vote on comic and animation content. The platform\'s social feed merges the engagement power of Instagram Reels with comic and animation content, allowing creators to grow audiences organically. Winning projects receive transparent, smart-contract-driven funding, providing creators both capital and community validation. To address monetization and creator income scarcity, Krono Labs offers an integrated token wallet system. Creators earn Krono Tokens (KRN) through audience engagement, chapter unlocks, and NFT/IP sales. This creates multiple revenue streams and true fractional IP ownership via blockchain, empowering artists with ongoing royalties and control over their work. Krono Labs also reinvests in the talent pipeline by funding digital libraries and creative studios in African schools, addressing the digital tools deficit. Finally, the platform\'s streaming section hosts short films, animations, and live drawing sessions, expanding exposure and storytelling formats.',
+            founded: '2025',
+            contact: 'info.kronolabs@gmail.com / 0780662296',
+            team: 'Krono Labs',
+            category: 'Other',
+             logo: require('../src/assets/2025-startups/kronos-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Kaascan',
+            description: 'Our solution is Kaascan, a complete cashless ecosystem designed to make life easier for parents, students, and schools. It starts from student registration. Each student gets their own smart student ID card on the spot with our portable HD camera and prints their card in just 1 minute. That means the student leaves registration already holding their smart card ready to use it immediately in their daily school life. This smart student ID is more than just an identification; it\'s a payment card that lets the student pay directly at the school\'s shop. To buy something, the student taps the card on the Kaascan device, enters their PIN, and the amount is instantly transferred to the shop\'s account. It\'s fast, secure, and completely cashless, with no need for physical money. Meanwhile, parents stay in control through the Kaascan mobile app. From their phone, they can load funds directly into their child\'s card, view all transactions, set daily spending limits, and even change the PIN if they need to. This solution makes transactions more transparent, cuts down fraud, and lets everyone track their expenses in real time, bringing transparency to schools all in a simple, reliable, and scalable system.',
+            founded: '2025',
+            contact: 'dieudufinnovation@gmail.com / 0787619387',
+            team: 'DUFITIMANA Dieudonne',
+            category: 'Education',
+             logo: require('../src/assets/2025-startups/kaascan-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'NABSIL Grain Bank Ltd.',
+            description: 'We provide a grain management and an inventory financing solution. Both are given as a package deal with no additional or hidden fee. In our Grain management service, farmers bring their grain to our facility right after harvest for preprocessing and mechanized drying. Here it is shelled, dried, and sorted. Once processed, farmers are able to store their grain in one of the warehouses we manage. These warehouses are pest, temperature, and humidity controlled to store grains optimally for long periods with no worry of post-harvest losses, allowing farmers to store their grains indefinitely. In our Inventory financing service, we enable farmers to take loans against their stored grains from one of our partnering financial institutions (unlocking the value of the stored grains as an asset). We use a unique blockchain-backed system that allows us to accurately appraise the stored grains\' value. This system affords farmers the freedom to not have to panic sell their grains at unfavorable prices just because they desperately need money at the harvest season, allowing them to take a loan at very low interest rates.',
+            founded: '2025',
+            contact: 'nabsilgrainbank@gmail.com / 0794555804',
+            team: 'NABSIL',
+            category: 'Agriculture',
+             logo: require('../src/assets/2025-startups/nabsil-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Hiba',
+            description: 'After seeing how Rwandan kiosk owners struggle to grow - not for lack of effort, but because they can\'t safely delegate or track their business - I built Hiba. Hiba combines two parts: a simple hardware device and a mobile app. The app lets the owner preload product names, prices, and descriptions. This info syncs directly to the hardware. The device tracks everything: barcoded and non-barcoded items, cash or credit payments, and even MoMo. Each transaction is recorded, and the data syncs to the owner\'s app in real-time, working even without internet. The device acts like a \'smart employee\' at the counter. Anyone - helper, spouse, or family - can use it without prior training. They scan a barcode or select from a list, and the right product and price pop up - no guesswork, no memory needed. If something goes wrong - like fake discounts or missing items - the owner can see it, act fast, and replace staff without chaos. The product database and structure build the business into a system. In short, I didn\'t just build a point-of-sale tool. I built a growth platform. Hiba is how kiosk owners stop surviving and start managing with structure, trust, and control.',
+            founded: '2025',
+            contact: 'ianhirwa81@gmail.com / 0790492139',
+            team: 'Hirwa Ian',
+            category: 'Software Development',
+             logo: require('../src/assets/2025-startups/hiba-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'INGOGA TECHNOLOGIES',
+            description: 'Our solution is Ubuzima Digital System (UDS), an AI powered healthcare system. The system leverages cutting-edge artificial intelligence, digital health solutions, and data analytics to streamline medical operations, enhance diagnostic accuracy, and improve patient outcomes. Healthcare systems in Africa face multiple challenges, including fragmented patient data, diagnostic inefficiencies, administrative bottlenecks, and limited access to specialized medical expertise. UDS is designed to address these challenges by digitizing medical processes, integrating AI-driven decision-making, and ensuring real-time data accessibility for healthcare providers. The key features are:\n\n1. Electronics Medical Record system\n\n2. NEXUN Intelligence AI: AI-powered diagnostics assist doctors in reducing errors and improving accuracy\n\n3. Digital Consent Forms & Online Payments\n\n4. Telemedicine and Remote consultation\n\n5. AI-Driven Disease Monitoring & Predictive Analytics: AI-powered early warning systems for disease outbreaks and epidemiology tracking, predicting high-risk patients based on historical data to improve prevention strategies, and real-time public health insights for government health departments and policymakers.\n\n6. Interoperability: Ensuring seamless data flow across different healthcare facilities and platforms.',
+            founded: '2025',
+            contact: 'ingogatechnologies@gmail.com / 0780328228',
+            team: 'ingoga technologies',
+            category: 'Health',
+             logo: require('../src/assets/2025-startups/ingoga-white.png'),
+            year: 2025,
+            link: '-'
+        },
+        {
+            name: 'Insyt AI',
+            description: 'Insyt is an AI-powered conversational analytics platform that enables businesses (and their customers) to interact with their data in real time using plain language - no SQL skills required. Designed for businesses in Africa, Insyt connects seamlessly to existing databases and allows users to ask questions in natural language such as English, Kinyarwanda, Swahili, and French, making data-driven decision-making accessible to everyone, including non-technical users. When you think of any question you have of your data, no matter how complex, skip all the complex steps you have to go through today. You just write that question to Insyt in the language that you understand, and Insyt does the rest. Also, Insyt delivers in-place analytics without needing to move data. Users can generate real-time visualizations, explore trends, and share customizable dashboards across the team easily. Insyt reduces dependency on data teams, drastically lowers analytics costs, and significantly shortens the time between a question and a decision from days/weeks to seconds. It has already demonstrated measurable impact helping clients in the energy and fintech sectors reduce operational inefficiencies and streamline reporting workflows by over 90%.',
+            founded: '2025',
+            contact: 'julius@insyt.co / +250798287659',
+            team: 'Julius Zannu',
+            category: 'Software Development',
+             logo: require('../src/assets/2025-startups/insyt-white.png'),
+            year: 2025,
+            link: 'https://insyt.co'
+        },
+        {
+            name: 'WeSperr',
+            description: 'Wesperr tackles the challenges of surveillance capitalism and AI-induced unemployment by offering a suite of innovative, user-centric products that empower individuals to take back control of their data and create economic opportunities. Our ecosystem ensures transparency, consent, and equitable benefits in the $1 trillion data market. Dovio is an AI-powered, privacy-first communication platform that enables secure messaging, group chats, and the ability to control or monetize personal data, giving users ownership of their digital interactions. Wesperr Wallet is a secure digital wallet for managing earnings and transactions within our ethical data economy, ensuring users retain full control. Prism, our AI-driven platform, transforms AI into a job creator by matching individuals to opportunities with precision, countering automation\'s threat. By ensuring explicit consent and transparent data practices, Wesperr counters the exploitation of personal data and builds a future where individuals, not corporations, benefit from the data revolution.',
+            founded: '2025',
+            contact: 'dondurkheim13@gmail.com / 0795587873',
+            team: 'Don Durkheim',
+            category: 'Software Development',
+             logo: require('../src/assets/2025-startups/wesperr-white.png'),
+            year: 2025,
+            link: '-'
+        }
         ]
  
