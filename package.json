@@ -10,13 +10,10 @@
   "dependencies": {
     "@fortawesome/fontawesome-free": "^6.6.0",
     "@tailwindcss/aspect-ratio": "^0.4.2",
-    "axios": "^1.7.7",
     "contentful": "^11.2.2",
     "core-js": "^3.8.3",
     "emailjs-com": "^3.2.0",
     "vue": "^3.2.13",
-    "vue-lazyload": "^3.0.0",
-    "vue-observe-visibility": "^1.0.0",
     "vue-router": "^4.4.3"
   },
   "devDependencies": {
@@ -28,12 +25,9 @@
     "autoprefixer": "^10.4.20",
     "eslint": "^7.32.0",
     "eslint-plugin-vue": "^8.0.3",
-    "file-loader": "^6.2.0",
     "image-webpack-loader": "^8.1.0",
-    "jpeg-js": "^0.4.4",
     "postcss": "^8.4.45",
     "postcss-loader": "^8.1.1",
-    "prerender-spa-plugin": "^3.4.0",
     "tailwindcss": "^3.4.11"
   },
   "eslintConfig": {

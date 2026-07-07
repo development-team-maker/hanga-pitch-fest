@@ -11,10 +11,10 @@
 
           <transition name="fade-slide-up" appear v-if="isVisible">
             <div
-              class="font-futura absolute  text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl top-2/4 left-4 sm:left-8 md:left-12 lg:left-16 xl:left-20 xl:2/4 text-center sm:text-left"
+              class="font-futura font-bold absolute  text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl top-2/4 left-4 sm:left-8 md:left-12 lg:left-16 xl:left-20 xl:2/4 text-center sm:text-left"
               ref="text">
               <p>{{ currentTitleLine1 }}</p>
-              <p>{{ currentTitleLine2 }}</p>
+              <p v-if="currentTitleLine2">{{ currentTitleLine2 }}</p>
             </div>
           </transition>
 
@@ -102,8 +102,8 @@ export default {
     return {
       currentComponent: 'StartupsPage',
       currentBgImage: require('@/assets/Hanga-24/home/insta-5.jpg'),
-      currentTitleLine1: '5 YEARS OF STARTUPS ',
-      currentTitleLine2: 'FUNDED BY HANGA',
+      currentTitleLine1: '6 YEARS OF HANGA PITCHFEST',
+      currentTitleLine2: '',
       headline: '',
       isSticky: false,
       originalOffsetTop: 0,
@@ -137,8 +137,8 @@ export default {
         if (section === 'startups') {
           this.currentComponent = 'StartupsPage';
           this.currentBgImage = require('@/assets/Hanga-24/home/insta-5.jpg');
-          this.currentTitleLine1 = '5 YEARS OF STARTUPS';
-          this.currentTitleLine2 = 'FUNDED BY HANGA';
+          this.currentTitleLine1 = '6 YEARS OF HANGA PITCHFEST';
+          this.currentTitleLine2 = '';
           this.headline = ''
         } else if (section === 'judges') {
           this.currentComponent = 'JudgesPage';
@@ -151,7 +151,7 @@ export default {
           this.currentComponent = 'PartnersPage';
           this.currentBgImage = require('@/assets/Hanga-24/about/event-7.jpg');
           this.currentTitleLine1 = ' PARTNERS IN INNOVATION –';
-          this.currentTitleLine2 = ' 5 YEARS OF COLLABORATION';
+          this.currentTitleLine2 = ' 6 YEARS OF COLLABORATION';
           this.headline = "Our mission is to discover and nurture Rwanda's most innovative startups, and our partners make this possible."
 
         } this.isVisible = true;

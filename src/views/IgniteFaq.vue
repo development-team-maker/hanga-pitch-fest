@@ -17,7 +17,7 @@
         <div class="flex flex-col sm:flex-row justify-between p-5 sm:p-10 space-y-12 sm:space-y-0 sm:space-x-12">
           <div class="space-y-6">
             <p class="font-gramatika text-navy text-2xl font-medium">Who can apply for the grant?</p>
-            <p class="font-gramatika text-gray-500">The grant is open to Rwandan-registered startups that meet the eligibility criteria for either Tier 1 (Ignite) or Tier 2 (Ignite+). To apply, your startup must be based in Rwanda and registered with the Rwanda Development Board (RDB) for a maximum of 5 years. Each startup should be innovation-driven, with the potential for high growth. If your startup is at the ideation stage, you may apply for Tier 1. If your startup has a Minimum Viable Product (MVP), you may apply for Tier 2.</p>
+            <p class="font-gramatika text-gray-500">The grant is open to Rwandan-registered startups that meet the eligibility criteria for either Tier 1 (Ignite) or Tier 2 (Ignite+). To apply, your startup must be based in Rwanda and registered with the Rwanda Development Board (RDB) for a maximum of 6 years. Each startup should be innovation-driven, with the potential for high growth. If your startup is at the ideation stage, you may apply for Tier 1. If your startup has a Minimum Viable Product (MVP), you may apply for Tier 2.</p>
             <hr class="border border-t-2 border-gray-200 w-auto" />
           </div>
   

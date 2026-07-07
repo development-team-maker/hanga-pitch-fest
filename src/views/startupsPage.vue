@@ -2,7 +2,7 @@
   <div class="overflow-hidden">
     <div class="min-h-screen">
       <!-- Main Section -->
-      <div class="py-16 pl-16 flex  flex-col md:flex-row" ref="observerElement">
+      <div class="py-16 px-4 sm:px-6 lg:pl-16 lg:pr-4 flex flex-col md:flex-row" ref="observerElement">
         <!-- Left Section with Main Image and Text -->
         <div class="w-full md:w-2/3 mb-4 md:mb-0 px-4">
           <transition name="fade-slide-up" appear v-if="isVisible">
@@ -13,7 +13,7 @@
           <transition name="fade-slide-up" appear v-if="isVisible">
             <div>
               <p class="font-gramatika mt-12 text-darknavy text-lg sm:text-xl" ref="text1">
-                Celebrating 5 years as the largest in-person technology event in Rwanda,
+                Celebrating 6 years as the largest in-person technology event in Rwanda,
                 Hanga Pitchfest continues to ignite & inspire innovation.</p>
               <router-link to="/pitch">
                 <button
@@ -113,62 +113,73 @@
 
       <!-- Hall of Fame Section -->
 
-      <h2 class="text-7xl md:text-6xl mt-10 text-navy font-futura mb-8 mx-16">HANGA HALL OF FAME</h2>
-      <div class="mt-24 sm:mt-32 bg-cover h-full"
+      <h2 class="text-4xl md:text-6xl mt-10 text-navy font-futura mb-8 mx-4 md:mx-16">HANGA HALL OF FAME</h2>
+      <div class="mt-12 sm:mt-32 bg-cover h-full"
         :style="{ backgroundImage: `url(${require('@/assets/notched.svg')})` }">
-        <div class="container mx-auto mb-20 px-4 py-8 md:py-16">
+        <div class="container mx-auto mb-20 px-5 py-8 md:py-16">
           <!-- <h2 class="text-6xl md:text-5xl mt-10 text-white font-futura mb-8">HANGA HALL OF FAME</h2> -->
-          <div class="slide-up space-y-8" ref="texty">
-            <div class="space-y-10 mt-24">
-              <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 items-center">
+          <div class="slide-up space-y-8 md:space-y-10" ref="texty">
+            <div class="space-y-8 md:space-y-10 mt-10 md:mt-24">
+              <div class="hall-logo-grid">
+                <img src="../assets/2025-startups/rebanatex.png" alt="Rebanatex" class="hall-logo">
+                <img src="../assets/2025-startups/neem.png" alt="Neem" class="hall-logo">
+                <img src="../assets/2025-startups/nabsil.png" alt="Nabsil" class="hall-logo">
+                <img src="../assets/2025-startups/ambucycle.png" alt="Ambucycle" class="hall-logo">
+                <img src="../assets/2025-startups/ingoga.png" alt="Ingoga" class="hall-logo">
+              </div>
+              <hr class="border-lineColor border-t-2">
+            </div>
+
+            <div class="space-y-8 md:space-y-10">
+              <div class="hall-logo-grid">
                 <img src="../assets/2024-startups/2024-startups/Sinc.png"
-                  class="w-[12vh] h-[10vh] lg:w-[10vh] lg:h-[10vh]">
+                  class="hall-logo">
                 <img src="../assets/2024-startups/2024-startups/Clenville.png"
-                  class="w-[12vh] h-[10vh] lg:w-[10vh] lg:h-[10vh]">
+                  class="hall-logo">
                 <img src="../assets/2024-startups/2024-startups/Afyawave.png"
-                  class="w-[12vh] h-[10vh] lg:w-[15vh] lg:h-[10vh]">
+                  class="hall-logo">
                 <img src="../assets/2024-startups/2024-startups/Lifeline.png"
-                  class="w-[12vh] h-[10vh] lg:w-[10vh] lg:h-[10vh]">
+                  class="hall-logo">
                 <img src="../assets/2024-startups/2024-startups/Geuza.png"
-                  class="w-[12vh] h-[10vh] lg:w-[10vh] lg:h-[10vh]">
+                  class="hall-logo">
               </div>
               <hr class="border-lineColor border-t-2">
             </div>
 
-            <div class="space-y-10">
-              <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 items-center">
-                <img src="../assets/2023/loopa.svg" alt="Loopa" class="w-[15vh] h-[15vh] lg:w-[20vh] lg:h-[20vh]">
-                <img src="../assets/2023/hova.svg" alt="Hova" class="w-[15vh] h-[15vh] lg:w-[20vh] lg:h-[20vh]">
-                <img src="../assets/2022/umurava.svg" alt="Umurava" class="w-[20vh] h-[20vh] lg:w-[25vh] lg:h-[25vh]">
-                <img src="../assets/2023/medixr.svg" alt="MedixR" class="w-[20vh] h-[20vh] lg:w-[20vh] lg:h-[20vh]">
-                <img src="../assets/2023/dope.svg" alt="Dope" class="w-[15vh] h-[15vh] lg:w-[20vh] lg:h-[20vh]">
+            <div class="space-y-8 md:space-y-10">
+              <div class="hall-logo-grid">
+                <img src="../assets/2023/loopa.svg" alt="Loopa" class="hall-logo">
+                <img src="../assets/2023/hova.svg" alt="Hova" class="hall-logo">
+                <img src="../assets/2022/umurava.svg" alt="Umurava" class="hall-logo">
+                <img src="../assets/2023/medixr.svg" alt="MedixR" class="hall-logo">
+                <img src="../assets/2023/dope.svg" alt="Dope" class="hall-logo">
               </div>
               <hr class="border-lineColor border-t-2">
             </div>
 
-            <div class="space-y-10">
-              <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-4 items-center">
-                <img src="../assets/2022/lifesten.svg" alt="Lifesten" class="w-[15vh] h-[15vh] lg:w-[20vh] lg:h-[20v]">
+            <div class="space-y-8 md:space-y-10">
+              <div class="hall-logo-grid">
+                <img src="../assets/2022/lifesten.svg" alt="Lifesten" class="hall-logo">
                 <img src="../assets/2022/paying-tone.svg" alt="Paying Tone"
-                  class="w-[15vh] h-[15vh] lg:w-[20vh] lg:h-[20v]">
+                  class="hall-logo">
                 <img src="../assets/2022/school-nest.svg" alt="School Nest"
-                  class="w-[15vh] h-[15vh] lg:w-[30vh] lg:h-[30v]">
-                <img src="../assets/2022/huza.svg" alt="Huza" class="w-[15vh] h-[15vh] lg:w-[20vh] lg:h-[20v]">
-                <img src="../assets/2022/mukika.svg" alt="Mukika" class="w-[15vh] h-[15vh] lg:w-[20vh] lg:h-[20v]">
+                  class="hall-logo">
+                <img src="../assets/2022/huza.svg" alt="Huza" class="hall-logo">
+                <img src="../assets/2022/mukika.svg" alt="Mukika" class="hall-logo">
               </div>
               <hr class="border-lineColor border-t-2">
             </div>
 
-            <div class="space-y-10">
-              <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-12 items-center">
+            <div class="space-y-8 md:space-y-10">
+              <div class="hall-logo-grid">
                 <img src="../assets/2021/afroduino.svg" alt="Afroduino"
-                  class="w-[20vh] h-[20vh] lg:w-[45vh] lg:h-[45v]">
+                  class="hall-logo">
                 <img src="../assets/2021/second-life-storage.svg" alt="Second Life Storage"
-                  class="w-[25vh] h-[25vh] lg:w-[30vh] lg:h-[30v]">
-                <img src="../assets/2021/bag.svg" alt="Bag" class="w-[12vh] h-[12vh] lg:w-[12vh] lg:h-[12v]">
+                  class="hall-logo">
+                <img src="../assets/2021/bag.svg" alt="Bag" class="hall-logo">
                 <img src="../assets/2021/karisimbi.svg" alt="Karisimbi"
-                  class="w-[25vh] h-[25vh] lg:w-[30vh] lg:h-[30v]">
-                <img src="../assets/2021/hova 2.png" alt="Hova 2" class="w-[15vh] h-[15vh] lg:w-[12vh] lg:h-[12vh]">
+                  class="hall-logo">
+                <img src="../assets/2021/hova 2.png" alt="Hova 2" class="hall-logo">
               </div>
             </div>
           </div>
@@ -462,6 +473,46 @@ export default {
 
 .fade-in-visible {
   opacity: 1;
+}
+
+.hall-logo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 1.75rem 1.25rem;
+}
+
+.hall-logo {
+  width: 100%;
+  max-width: 132px;
+  height: 72px;
+  object-fit: contain;
+  justify-self: center;
+}
+
+@media (min-width: 640px) {
+  .hall-logo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .hall-logo-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2rem;
+  }
+
+  .hall-logo {
+    max-width: 150px;
+    height: 96px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hall-logo {
+    max-width: 180px;
+    height: 112px;
+  }
 }
 
 /* Fade and Slide Up */

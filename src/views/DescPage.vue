@@ -43,7 +43,16 @@
       <div class="space-y-8 mt-10 lg:mt-0">
         <transition name="fade-slide-up" appear v-if="isVisible">
         <div class="border border-descColor p-8 lg:p-36 flex flex-shrink-0 h-[350px] justify-center items-center">
-          <img :src="startup.logo" class="h-32 w-32 lg:h-60 lg:w-60 object-contain" />
+          <img v-if="startup.logo" :src="startup.logo" :alt="`${startup.name} logo`" class="h-32 w-32 lg:h-60 lg:w-60 object-contain" />
+          <div
+            v-else
+            class="startup-detail-placeholder-logo"
+            :aria-label="`${startup.category || 'Startup'} placeholder logo`"
+            role="img"
+          >
+            <span class="startup-detail-placeholder-mark">{{ placeholderInitials(startup.category) }}</span>
+            <span class="startup-detail-placeholder-label">{{ placeholderLabel(startup.category) }}</span>
+          </div>
         </div>
         </transition>
       
@@ -112,8 +121,46 @@ goBackToFilteredList() {
     },
 
 methods: {
+    normalizedCategory(category) {
+      return (category || 'Startup').trim();
+    },
 
- 
+    placeholderInitials(category) {
+      const normalized = this.normalizedCategory(category);
+      const words = normalized
+        .replace(/&/g, ' ')
+        .replace(/[/-]/g, ' ')
+        .split(/\s+/)
+        .filter(Boolean);
+
+      if (words.length === 0) {
+        return 'ST';
+      }
+
+      return words
+        .slice(0, 2)
+        .map((word) => word.charAt(0).toUpperCase())
+        .join('');
+    },
+
+    placeholderLabel(category) {
+      const normalized = this.normalizedCategory(category);
+      const labels = {
+        'Software Development': 'Technology',
+        Transport: 'Mobility',
+        Transportation: 'Mobility',
+        Fintech: 'Fintech',
+        Finance: 'Fintech',
+        Health: 'Health',
+        Agriculture: 'Agriculture',
+        Education: 'Education',
+        Technology: 'Technology',
+        Gaming: 'Gaming',
+        Energy: 'Energy',
+      };
+
+      return labels[normalized] || normalized;
+    },
 
     initiativeAnimations() {
   
@@ -134,6 +181,49 @@ methods: {
 
 
 <style>
+.startup-detail-placeholder-logo {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 220px;
+  justify-content: center;
+  padding: 24px;
+  width: 220px;
+}
+
+.startup-detail-placeholder-mark {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 999px;
+  color: #6b7280;
+  display: flex;
+  font-family: Gramatika, sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  height: 92px;
+  justify-content: center;
+  line-height: 1;
+  width: 92px;
+}
+
+.startup-detail-placeholder-label {
+  color: rgba(255, 255, 255, 0.86);
+  font-family: Gramatika, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.2;
+  max-width: 100%;
+  overflow: hidden;
+  text-align: center;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
 /* General Fade */
 .fade-enter-active,
 .fade-leave-active {

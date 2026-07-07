@@ -52,7 +52,7 @@
           className="flex flex-col lg:mr-4 lg:ml-12 lg:flex-row sm:mt-12 lg:mt-24 w-full px-4 lg:px-8 xl:px-8 py-12  mx-auto">
           <transition name="fade-slide-left" appear v-if="isVisible1">
             <div className="lg:w-1/3 space-y-4 lg:mt-8 mb-8 lg:mb-0 lg:pr-8 self-start">
-              <p className="text-3xl md:text-4xl lg:text-6xl xl:text-7xl font-futura text-navy">5 YEARS </p>
+              <p className="text-3xl md:text-4xl lg:text-6xl xl:text-7xl font-futura text-navy">6 YEARS </p>
               <p className="text-3xl md:text-4xl lg:text-6xl xl:text-7xl font-futura text-navy">OF IMPACT</p>
             </div>
           </transition>
@@ -68,7 +68,7 @@
             <transition name="fade-slide-up" v-if="isVisible1" appear>
 
               <p className="text-navy text-justify font-gramatika text-sm md:text-base lg:text-xl 2xl:text-2xl">
-                Across five editions, startups have connected with angel
+                Across six editions, startups have connected with angel
                 investors, venture capitalists, and key stakeholders who continue
                 to provide the necessary funding and mentorship to scale their businesses.
 
@@ -210,7 +210,7 @@
               <h1 class="font-futura text-navy text-5xl md:text-7xl">HANGA IS</h1>
               <h1 class="font-futura text-navy text-5xl md:text-7xl">ORGANIZED BY</h1>
               <p class="text-navy font-gramatika mt-6 text-sm sm:text-base md:text-lg lg:text-lg xl:text-xl">Proudly
-                celebrating 5 years of partnership in innovation.</p>
+                celebrating 6 years of partnership in innovation.</p>
             </div>
           </transition>
           <div class="flex flex-wrap mt-12 md:mt-16 w-full">
@@ -246,7 +246,7 @@
       <div class="ml-4 lg:ml-12 mt-24">
         <div>
 
-          <h1 class="font-futura text-navy text-5xl lg:text-7xl fade-in ">5 YEARS OF EVENT <br> HIGHLIGHTS</h1>
+          <h1 class="font-futura text-navy text-5xl lg:text-7xl fade-in ">6 YEARS OF EVENT <br> HIGHLIGHTS</h1>
           <p class="font-gramatika text-navy text-xl mt-4 fade-in">Watch our past thrilling events highlights</p>
         </div>
 
@@ -544,7 +544,7 @@ export default {
 
       baseText: [
         'Our mission is to discover, celebrate, and nurture Rwandas most innovative tech-enabled startups. ',
-        'For five years, Hanga Pitchfest has stood as the flagship stage where ideas become impact.',
+        'For six years, Hanga Pitchfest has stood as the flagship stage where ideas become impact.',
       ],
 
       statsItems: [

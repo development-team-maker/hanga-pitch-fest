@@ -37,7 +37,7 @@
             <transition name="fade-slide-right" appear v-if="isVisible">
               <p class="text-base lg:text-xl font-gramatika text-darkGray">
                 Hanga Pitchfest is back and bigger than ever! Designed to catalyze Rwanda's most promising startups,
-                this new model introduces a multi-phase, performance-driven program that nurtures early-stage ventures,
+                this new model introduces a multi phase, performance driven program that nurtures early stage ventures,
                 sharpens ecosystem collaboration, and positions Rwanda as a regional tech leader.
               </p>
             </transition>
@@ -63,8 +63,8 @@
             <ul class="list-disc pl-6 space-y-5 text-xl text-darkGray font-gramatika">
               <transition-group name="fade-slide-up">
                 <li v-for="(item, index) in [
-                  'Structured Support Over 3–4 Months',
-                  'Milestone-Based Startup Progression',
+                  'Structured Support Over 3 to 4 Months',
+                  'Milestone Based Startup Progression',
                   'Deeper Ecosystem Collaboration',
                   'Investment & Partnership Readiness',
                   'Dedicated Track for Deep Tech Startups'
@@ -118,72 +118,65 @@
       <!-- Journey Section -->
       <div ref="observerElement1">
         <transition name="fade-slide-right" appear v-if="isVisible1">
-          <div class="container min-h-screen pt-28 mx-auto px-4  lg:py-48 lg:px-12 xl:max-w-none ">
+          <div class="container pt-16 md:pt-28 mx-auto px-4 lg:min-h-screen lg:py-48 lg:px-12 xl:max-w-none ">
             <p class="text-2xl md:text-6xl font-futura text-navy">THE JOURNEY: PHASE <br> BREAKDOWN</p>
 
-            <div class="relative absolute w-full lg:pt-32">
+            <div class="relative w-full pt-12 lg:pt-32">
               <div
-                class="flex flex-col absolute lg:flex-row lg:justify-between mb-20 space-y-24 lg:space-y-0 lg:space-x-8">
+                class="flex flex-col lg:flex-row lg:justify-between mb-20 space-y-16 lg:space-y-0 lg:space-x-8">
                 <!-- Phase 1 -->
-                <div class="w-full absolute lg:w-1/3 space-y-4 relative">
-                  <img src="../assets/one.svg" class="absolute -top-16 left-0 h-16 w-16">
-                  <p class="font-futura text-4xl text-navy pt-8">TOP 45 STARTUPS</p>
+                <div class="w-full lg:w-1/3 space-y-4 relative pt-20">
+                  <img src="../assets/one.svg" class="absolute top-0 left-0 h-16 w-16">
+                  <p class="font-futura text-4xl text-navy">TOP 45 STARTUPS</p>
                   <p class="font-gramatika text-lg text-darkGray">
                     The program kicks off with the
-                    <span class="text-tangerine font-bold">ESO Bootcamp on 18th–19th August</span>,
+                    <span class="text-tangerine font-bold">Call for Applications from June 30th to July 31st</span>,
                     followed by the
-                    <span class="text-tangerine font-bold">Startups Bootcamp from 20th August to 26th September</span>,
+                    <span class="text-tangerine font-bold">Top 45 Selection and Bootcamp from 3rd August to 24th September</span>,
                     and concludes with
-                    <span class="text-tangerine font-bold">Selection and Pitching on 29th–30th September and 1st
-                      October</span>.
+                    <span class="text-tangerine font-bold">Selection and Pitching from 25th to 28th September</span>.
                   </p>
                 </div>
 
                 <!-- Phase 2 -->
-                <div class="w-full lg:w-1/3 space-y-4 relative">
-                  <img src="../assets/two.svg" class="absolute -top-16 left-0 h-16 w-16">
-                  <p class="font-futura text-4xl text-navy pt-8">TOP 25 STARTUPS</p>
+                <div class="w-full lg:w-1/3 space-y-4 relative pt-20">
+                  <img src="../assets/two.svg" class="absolute top-0 left-0 h-16 w-16">
+                  <p class="font-futura text-4xl text-navy">TOP 25 STARTUPS</p>
                   <p class="font-gramatika text-lg text-darkGray">
                     The journey continues with the
-                    <span class="text-tangerine font-bold">Top 25 Announcement on 3rd October</span>,
+                    <span class="text-tangerine font-bold">Top 25 Announcement</span>,
                     leading into the
-                    <span class="text-tangerine font-bold">Top 25 Startups Sprint Bootcamp from 6th–31st October</span>.
-                    This stage features critical eliminations on
-                    <span class="text-tangerine font-bold">17th, 24th, and 31st October</span>.
+                    <span class="text-tangerine font-bold">Top 25 Sprint from 30th September to 28th October</span>.
                   </p>
                 </div>
 
                 <!-- Phases 3 & 4 -->
                 <div class="w-full lg:w-1/3 space-y-24 lg:space-y-44">
                   <!-- Phase 3 -->
-                  <div class="w-full space-y-4 -mt-4 relative">
-                    <img src="../assets/three.svg" class="absolute -top-16 left-0 h-16 w-16">
-                    <div class="space-y-8 pt-8">
+                  <div class="w-full space-y-4 relative pt-20">
+                    <img src="../assets/three.svg" class="absolute top-0 left-0 h-16 w-16">
+                    <div class="space-y-8">
                       <p class="font-futura text-4xl text-navy">TOP 10 STARTUPS</p>
                       <p class="font-gramatika text-lg text-darkGray">
                         The program advances with the
-                        <span class="text-tangerine font-bold">Top 10 Announcement on 1st–2nd November</span>,
-                        followed by the
-                        <span class="text-tangerine font-bold">Top 10 Scale Up Masterclass Bootcamp from 3rd–7th
-                          November</span>,
-                        where startups gain advanced strategies to scale their ventures.
+                        <span class="text-tangerine font-bold">Top 10 Final Sprint from 29th October to 6th November</span>,
+                        where startups gain advanced strategies to scale their ventures and prepare for the finals.
                       </p>
 
                     </div>
                   </div>
 
                   <!-- Phase 4 -->
-                  <div class="w-full space-y-4 relative">
+                  <div class="w-full space-y-4 relative pt-20 lg:pt-0">
                     <img src="../assets/four.svg"
-                      class="absolute -top-16 left-0 lg:-top-16 2xl:top-32 lg:left-12 h-16 w-16">
+                      class="absolute top-0 left-0 lg:-top-16 2xl:top-32 lg:left-12 h-16 w-16">
                     <div class="space-y-4 pt-8 lg:pt-8 2xl:pt-52">
                       <p class="font-futura text-4xl text-navy">FINAL PITCHING</p>
                       <p class="font-gramatika text-lg text-darkGray">
                         The journey concludes with the
-                        <span class="text-tangerine font-bold">Top 5 Finalists Announcement on 10th November</span>,
+                        <span class="text-tangerine font-bold">Top 5 Finalists Announcement on 9th November</span>,
                         leading to the grand
-                        <span class="text-tangerine font-bold">Final Pitching and Awarding Ceremony on 14th November
-                          2025</span>.
+                        <span class="text-tangerine font-bold">Final Pitching and Awarding Ceremony from 19th to 20th November</span>.
                       </p>
 
 
@@ -192,7 +185,7 @@
                 </div>
               </div>
 
-              <div class="hidden lg:block relative absolute -top-12 left-8 w-full">
+              <div class="hidden lg:block relative -top-12 left-8 w-full">
                 <img src="../assets/Subtract.svg" class="w-full h-auto">
               </div>
             </div>
@@ -201,10 +194,10 @@
       </div>
 
       <!-- Core Feature Section -->
-      <div class="relative  mt-96 lg:mt-32 h-auto min-h-[600px]">
-        <div class="mt-20 py-16  sm:mt-32 bg-cover h-full"
+      <div class="relative mt-16 lg:mt-32 h-auto min-h-[600px]">
+        <div class="mt-8 py-16 sm:mt-20 lg:mt-32 bg-cover h-full"
           :style="{ backgroundImage: `url(${require('@/assets/notched.svg')})` }">
-          <div class="lg:text-left w-2/4 space-y-2 ml-8 mt-24">
+          <div class="lg:text-left w-full lg:w-2/4 space-y-2 ml-4 lg:ml-8 mt-8 lg:mt-24">
             <p class="text-5xl lg:text-5xl font-futura text-white">CORE PROGRAM <br> FEATURES</p>
           </div>
 
@@ -246,10 +239,10 @@
             <div class="flex flex-col md:flex-row space-y-6 md:space-y-0 md:space-x-6">
               <div class="w-full md:w-1/3 space-y-4">
                 <img src="../assets/website icons-07.svg" alt="" class="w-[50px] h-[50px]">
-                <p class="text-xl lg:text-xl font-gramatika text-white font-bold">Real-World Problem Solving</p>
+                <p class="text-xl lg:text-xl font-gramatika text-white font-bold">Real World Problem Solving</p>
                 <p class="text-white font-gramatika">Private sector and cooperatives share real <br> industry
                   challenges. Startups respond with <br>
-                  solutions that can be tested, validated, and <br> scaled — with support from experts and <br>
+                  solutions that can be tested, validated, and <br> scaled with support from experts and <br>
                   researchers.</p>
               </div>
               <div class="w-full md:w-1/3 space-y-4">
@@ -259,7 +252,7 @@
                 </p>
                 <ul class="list-disc pl-6 space-y-2 text-sm text-white font-gramatika">
                   <li>Investor roundtables</li>
-                  <li>Corporate-startup matchmaking</li>
+                  <li>Corporate startup matchmaking</li>
                   <li>Ongoing dialogue between startups, <br> ESOs, corporates, and investors</li>
                 </ul>
               </div>
@@ -267,7 +260,7 @@
                 <img src="../assets/website icons_visibility.svg" alt="" class="w-[50px]">
                 <p class="text-xl lg:text-xl font-gramatika text-white font-bold">Visibility & Storytelling</p>
                 <p class="text-white font-gramatika">Startups take on a marketing challenge to <br> boost storytelling
-                  skills and brand clarity <br> — essential for winning investor and <br> partner confidence.</p>
+                  skills and brand clarity, which are essential <br> for winning investor and <br> partner confidence.</p>
               </div>
 
             </div>
@@ -294,7 +287,7 @@
               <p class="text-navy font-gramatika text-lg lg:text-xl 2xl:text-2xl">
                 Whether you're building a disruptive solution or scaling an early win, Hanga Pitchfest is your
                 launchpad. With expert support,
-                ecosystem collaboration, and real investor engagement, this is more than a pitch—it’s a journey toward
+                ecosystem collaboration, and real investor engagement, this is more than a pitch. It is a journey toward
                 real growth. <br> <br> Let’s build the future, together.
               </p>
               <router-link to="/contact">

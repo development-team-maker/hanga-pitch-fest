@@ -92,7 +92,16 @@
             }" class="startup-card-link">
               <transition name="fade-slide-up" appear v-if="isVisible">
                 <div class="startup-logo-box mt-2 mb-4">
-                  <img :src="startup.logo" alt=" No Logo" class="startup-logo" />
+                  <img v-if="startup.logo" :src="startup.logo" :alt="`${startup.name} logo`" class="startup-logo" />
+                  <div
+                    v-else
+                    class="startup-placeholder-logo"
+                    :aria-label="`${startup.category || 'Startup'} placeholder logo`"
+                    role="img"
+                  >
+                    <span class="startup-placeholder-mark">{{ placeholderInitials(startup.category) }}</span>
+                    <span class="startup-placeholder-label">{{ placeholderLabel(startup.category) }}</span>
+                  </div>
                 </div>
               </transition>
 
@@ -307,16 +316,16 @@ export default {
         { name: 'DURABLOC ECO SYSTEMS', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/durabloc.png')},
         { name: 'Examira Group Ltd', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/examira.png')},
         { name: 'SMART SCHOOL RWANDA', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/smart-school.png')},
-        { name: 'ePOBox powered by MPost', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/afrotag.png')},
-        { name: 'Sky360 Real Estate Solutions', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/afrotag.png')},
+        { name: 'ePOBox powered by MPost', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/epobox.png')},
+        { name: 'Sky360 Real Estate Solutions', category: 'Other', year: 2025 },
         { name: 'RE-BANATEX', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/rebanatex.png')},
         { name: 'Agrodiol ltd', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/agrodiol.png')},
         { name: 'Eshuri Limited', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/eshuri.png')},
         { name: 'DI-FARM', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/difarm.png')},
         { name: 'Greenri', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/greenri.png')},
-        { name: 'Legacy of Rwanda', category: 'Education', year: 2025 , logo: require('../assets/2025-startups/afrotag.png') },
+        { name: 'Legacy of Rwanda', category: 'Education', year: 2025 },
         { name: 'ZaZu Manufacturing LTD', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/zazu.png')},
-        { name: 'POWER EASY', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/afrotag.png')},
+        { name: 'POWER EASY', category: 'Other', year: 2025 },
         { name: 'Baza Analytics', category: 'Software Development', year: 2025 , logo: require('../assets/2025-startups/baza.png')},
         { name: 'Digital Realm Entertainment', category: 'Other', year: 2025 , logo: require('../assets/2025-startups/realm.png')},
         { name: 'ECOCAPTURE SOLUTIONS LTD', category: 'Agriculture', year: 2025 , logo: require('../assets/2025-startups/ecocapture.png')},
@@ -374,6 +383,45 @@ export default {
   },
 
   methods: {
+    normalizedCategory(category) {
+      return (category || 'Startup').trim();
+    },
+
+    placeholderInitials(category) {
+      const normalized = this.normalizedCategory(category);
+      const words = normalized
+        .replace(/&/g, ' ')
+        .replace(/[/-]/g, ' ')
+        .split(/\s+/)
+        .filter(Boolean);
+
+      if (words.length === 0) {
+        return 'ST';
+      }
+
+      return words
+        .slice(0, 2)
+        .map((word) => word.charAt(0).toUpperCase())
+        .join('');
+    },
+
+    placeholderLabel(category) {
+      const normalized = this.normalizedCategory(category);
+      const labels = {
+        'Software Development': 'Technology',
+        Transport: 'Mobility',
+        Transportation: 'Mobility',
+        Fintech: 'Fintech',
+        Health: 'Health',
+        Agriculture: 'Agriculture',
+        Education: 'Education',
+        Technology: 'Technology',
+        Gaming: 'Gaming',
+        Energy: 'Energy',
+      };
+
+      return labels[normalized] || normalized;
+    },
 
     initiativeAnimations() {
 
@@ -415,6 +463,48 @@ export default {
   justify-content: center;
   max-width: 150px;
   width: 100%;
+}
+
+.startup-placeholder-logo {
+  align-items: center;
+  background: #f4f5f7;
+  border: 1px solid #d9dde8;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 72px;
+  justify-content: center;
+  max-width: 132px;
+  padding: 8px 10px;
+  width: 100%;
+}
+
+.startup-placeholder-mark {
+  align-items: center;
+  background: #9ca3af;
+  border-radius: 999px;
+  color: #ffffff;
+  display: flex;
+  font-family: Gramatika, sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  height: 34px;
+  justify-content: center;
+  line-height: 1;
+  width: 34px;
+}
+
+.startup-placeholder-label {
+  color: #6b7280;
+  font-family: Gramatika, sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .fade-in {

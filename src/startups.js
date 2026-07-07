@@ -1587,7 +1587,6 @@
             contact: 'grerwanda@gmail.com / 250782996081',
             team: 'GRE',
             category: 'Other',
-             logo: require('../src/assets/2025-startups/afrotag-white.png'),
             year: 2025,
             link: '-'
         },
@@ -1653,7 +1652,6 @@
             contact: 'lucgakire@gmail.com / 0789839151',
             team: 'Gakire Luc',
             category: 'Education',
-             logo: require('../src/assets/2025-startups/afrotag-white.png'),
             year: 2025,
             link: '-'
         },
@@ -1675,7 +1673,6 @@
             contact: 'enduwayezu95@gmail.com / +250791012347',
             team: 'NUWAYEZU Eric',
             category: 'Other',
-             logo: require('../src/assets/2025-startups/afrotag-white.png'),
             year: 2025,
             link: '-'
         },
@@ -1917,7 +1914,7 @@
             contact: 'dondurkheim13@gmail.com / 0795587873',
             team: 'Don Durkheim',
             category: 'Software Development',
-             logo: require('../src/assets/2025-startups/wesperr-white.png'),
+            logo: require('../src/assets/2025-startups/wesperr-white.png'),
             year: 2025,
             link: '-'
         }

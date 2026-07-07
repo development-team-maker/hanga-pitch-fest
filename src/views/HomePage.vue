@@ -58,7 +58,7 @@
       <div class="w-full bg-white lg:ml-16 sm:ml-0">
         <div class="w-full px-4 mt-32 fade-in">
           <p class="font-futura text-navy text-4xl sm:text-5xl md:text-7xl">IGNITING AND INSPIRING </p>
-          <p class="font-futura text-navy text-4xl sm:text-5xl md:text-7xl">INNOVATION – 5 YEARS STRONG</p>
+          <p class="font-futura text-navy text-4xl sm:text-5xl md:text-7xl">INNOVATION – 6 YEARS STRONG</p>
         </div>
 
         <div class="flex flex-col md:flex-row mt-20">
@@ -169,7 +169,7 @@
               <div>
                 <p class="text-xl sm:text-2xl md:text-3xl lg:text-2xl text-white font-gramatika">
                   The largest in-person technology event in Rwanda designed to ignite & inspire innovation, Hanga
-                  Pitchfest is returning for its fifth edition.
+                  Pitchfest is returning for its sixth edition.
                 </p>
               </div>
               <router-link to="/pitch">
@@ -209,54 +209,57 @@
             <div class="flex-1 md:w-1/2 lg:flex-[1.3] space-y-6">
 
               <!-- First Image Block -->
-              <div class="relative aspect-w-16 h-[60vh] aspect-h-10 ">
-                <img src="../assets/Hanga-24/home/speaker-2.jpg" class="w-full h-full object-cover">
-                <div class="absolute inset-0"
-                  style="background: linear-gradient(to top, rgba(1, 9, 48, 0.76) 0%, rgba(1, 9, 48, 0.76) 30%, rgba(1, 9, 48, 0.2) 70%);">
-                  <div class="absolute bottom-0 inset-x-0 p-4 text-center fade-in">
-                    <p class="text-white text-lg text-justify font-gramatika p-2">
-                      <span class="font-futura text-tangerine text-5xl ml-2">"</span>
-                      When we think about young people and jobs,
-                      we often approach it from the perspective of
-                      solving Africa’s youth challenges, focusing
-                      mainly on job numbers. What we don’t always
-                      recognize is that investing in this space goes
-                      beyond livelihoods; we are actually nurturing a
-                      workforce that is solving wicked development
-                      challenges. And that is what we’re seeing at
-                      Hanga.
+              <div class="relative aspect-w-16 h-[60vh] aspect-h-10 cursor-pointer overflow-hidden group" @click="activeSpeaker = activeSpeaker === 1 ? null : 1">
+                <img src="../assets/Hanga-24/home/speaker-2.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <!-- Default: name at bottom -->
+                <div class="absolute bottom-0 inset-x-0 flex flex-col justify-end p-4 pt-20 bg-gradient-to-t from-[#010930] to-transparent pointer-events-none transition-opacity duration-300" :class="activeSpeaker === 1 ? 'opacity-0' : 'opacity-100'">
+                  <div class="mt-auto flex items-center space-x-2">
+                    <hr class="w-[30px] border-2 border-tangerine">
+                    <p class="font-futura text-white text-2xl drop-shadow-md">MS. AHUNNA EZIAKONWA</p>
+                  </div>
+                  <p class="text-tangerine font-gramatika text-sm ml-[38px]">Tap to read quote</p>
+                </div>
+                <!-- Active: quote centred, name at bottom -->
+                <div class="absolute inset-0 flex flex-col justify-between p-6 transition-opacity duration-300"
+                  :class="activeSpeaker === 1 ? 'opacity-100' : 'opacity-0 lg:group-hover:opacity-100'"
+                  style="background: rgba(1, 9, 48, 0.88);">
+                  <div class="flex-1 flex items-center">
+                    <p class="text-white text-lg text-justify font-gramatika">
+                      <span class="font-futura text-tangerine text-5xl">&ldquo;</span>
+                      When we think about young people and jobs, we often approach it from the perspective of solving Africa’s youth challenges, focusing mainly on job numbers. What we don’t always recognize is that investing in this space goes beyond livelihoods; we are actually nurturing a workforce that is solving wicked development challenges. And that is what we’re seeing at Hanga.
                     </p>
-                    <div class="flex space-x-2 ml-2">
-                      <hr class="w-[50px] border-2 mt-2">
-                      <p class="font-futura text-white text-2xl">MS. AHUNNA EZIAKONWA</p>
-                    </div>
+                  </div>
+                  <div class="flex items-center space-x-2">
+                    <hr class="w-[30px] border-2 border-tangerine">
+                    <p class="font-futura text-white text-2xl">MS. AHUNNA EZIAKONWA</p>
                   </div>
                 </div>
               </div>
 
               <!-- Second Image Block -->
-              <div class="relative aspect-w-16 h-[60vh] aspect-h-10 ">
-                <img src="../assets/Hanga-24/home/speaker-3.jpg" class="w-full h-full object-cover">
-                <div class="absolute inset-0"
-                  style="background: linear-gradient(to top, rgba(1, 9, 48, 0.76) 0%, rgba(1, 9, 48, 0.76) 30%, rgba(1, 9, 48, 0.2) 70%);">
-                  <div class="absolute bottom-0 inset-x-0 p-4 text-center fade-in">
-                    <p class="text-white text-lg text-justify font-gramatika p-2">
-                      <span class="font-futura text-tangerine text-5xl ml-2">"</span>
-                      Our vision was very simple but very clear: to
-                      identify and support Rwandan innovators,
-                      helping them turn ideas into scalable
-                      solutions. And this is what we witness today,
-                      five years later. Hanga has grown into a
-                      national initiative that is driving Rwanda’s
-                      innovation ecosystem. Our special thanks go
-                      to MINICT, AGGPR, the Norrsken
-                      Foundation, and the many others who were
-                      there at the very beginning.
+              <div class="relative aspect-w-16 h-[60vh] aspect-h-10 cursor-pointer overflow-hidden group" @click="activeSpeaker = activeSpeaker === 2 ? null : 2">
+                <img src="../assets/Hanga-24/home/speaker-3.jpg" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+                <!-- Default: name at bottom -->
+                <div class="absolute bottom-0 inset-x-0 flex flex-col justify-end p-4 pt-20 bg-gradient-to-t from-[#010930] to-transparent pointer-events-none transition-opacity duration-300" :class="activeSpeaker === 2 ? 'opacity-0' : 'opacity-100'">
+                  <div class="mt-auto flex items-center space-x-2">
+                    <hr class="w-[30px] border-2 border-tangerine">
+                    <p class="font-futura text-white text-2xl drop-shadow-md">HON. YVES IRADUKUNDA</p>
+                  </div>
+                  <p class="text-tangerine font-gramatika text-sm ml-[38px]">Tap to read quote</p>
+                </div>
+                <!-- Active: quote centred, name at bottom -->
+                <div class="absolute inset-0 flex flex-col justify-between p-6 transition-opacity duration-300"
+                  :class="activeSpeaker === 2 ? 'opacity-100' : 'opacity-0 lg:group-hover:opacity-100'"
+                  style="background: rgba(1, 9, 48, 0.88);">
+                  <div class="flex-1 flex items-center">
+                    <p class="text-white text-lg text-justify font-gramatika">
+                      <span class="font-futura text-tangerine text-5xl">&ldquo;</span>
+                      Our vision was very simple but very clear: to identify and support Rwandan innovators, helping them turn ideas into scalable solutions. And this is what we witness today, five years later. Hanga has grown into a national initiative that is driving Rwanda's innovation ecosystem. Our special thanks go to MINICT, AGGPR, the Norrsken Foundation, and the many others who were there at the very beginning.
                     </p>
-                    <div class="flex space-x-2 ml-2">
-                      <hr class="w-[50px] border-2 mt-2">
-                      <p class="font-futura text-white text-2xl">HON.YVES IRADUKUNDA </p>
-                    </div>
+                  </div>
+                  <div class="flex items-center space-x-2">
+                    <hr class="w-[30px] border-2 border-tangerine">
+                    <p class="font-futura text-white text-2xl">HON. YVES IRADUKUNDA</p>
                   </div>
                 </div>
               </div>
@@ -264,25 +267,29 @@
             </div>
 
             <!-- Right Column (Single Large Image) -->
-            <div class="relative md:w-full lg:w-3/4 flex-1 lg:flex-[2] aspect-w-16 aspect-h-10 lg:h-auto ">
-              <img src="../assets/Hanga-24/home/speaker-1.jpg" class="w-full h-full min-h-[400px] object-cover">
-              <div class="absolute inset-0"
-                style="background: linear-gradient(to top, rgba(1, 9, 48, 0.76) 0%, rgba(1, 9, 48, 0.76) 30%, rgba(1, 9, 48, 0.2) 70%);">
-                <div class="absolute -bottom-36 lg:bottom-0 inset-x-0 p-4 text-center fade-in">
-                  <p class="text-white text-justify text-xl font-gramatika p-2">
-                    <span class="font-futura text-tangerine text-5xl ml-2">"</span>
-                    I believe the best way to predict the future of Rwanda and Africa is to let young people build it
-                    one banana stem at a time, one smart insole at a time, one grain silo, one ambulance ride, one
-                    hospital at a time. This shows that the future is crowded with good ideas, and I sincerely hope
-                    that is exactly what it will be. To our startups, congratulations. To our partners, let’s do
-                    even bigger, bolder, and more intentionally. To my fellow policymakers, let’s ensure our
-                    policies and budgets match the ambition we see in this room.
+            <div class="relative min-h-[760px] md:min-h-[820px] md:w-full lg:w-3/4 flex-1 lg:flex-[2] lg:min-h-0 lg:aspect-w-16 lg:aspect-h-10 lg:h-auto cursor-pointer overflow-hidden group" @click="activeSpeaker = activeSpeaker === 3 ? null : 3">
+              <img src="../assets/Hanga-24/home/speaker-1.jpg" class="w-full h-full min-h-[400px] object-cover transition-transform duration-500 group-hover:scale-105">
+              <!-- Default: name at bottom -->
+              <div class="absolute bottom-0 inset-x-0 flex flex-col justify-end p-6 pt-24 bg-gradient-to-t from-[#010930] to-transparent pointer-events-none transition-opacity duration-300" :class="activeSpeaker === 3 ? 'opacity-0' : 'opacity-100'">
+                <div class="mt-auto flex items-center space-x-2">
+                  <hr class="w-[30px] border-2 border-tangerine">
+                  <p class="font-futura text-white text-3xl drop-shadow-md">HON. PAULA INGABIRE</p>
+                </div>
+                <p class="text-tangerine font-gramatika text-lg ml-[38px]">Tap to read quote</p>
+              </div>
+              <!-- Active: quote centred, name at bottom -->
+              <div class="absolute inset-0 flex flex-col justify-between p-8 md:p-12 transition-opacity duration-300"
+                :class="activeSpeaker === 3 ? 'opacity-100' : 'opacity-0 lg:group-hover:opacity-100'"
+                style="background: rgba(1, 9, 48, 0.88);">
+                <div class="flex-1 flex items-center">
+                  <p class="text-white text-justify text-lg md:text-2xl font-gramatika">
+                    <span class="font-futura text-tangerine text-5xl">&ldquo;</span>
+                    I believe the best way to predict the future of Rwanda and Africa is to let young people build it one banana stem at a time, one smart insole at a time, one grain silo, one ambulance ride, one hospital at a time. This shows that the future is crowded with good ideas, and I sincerely hope that is exactly what it will be. To our startups, congratulations. To our partners, let's do even bigger, bolder, and more intentionally. To my fellow policymakers, let's ensure our policies and budgets match the ambition we see in this room.
                   </p>
-                  <div class="flex space-x-2 ml-2">
-                    <hr class="w-[50px] border-2 mt-2">
-                    <p class="font-futura text-white text-2xl"> HON. PAULA INGABIRE</p>
-
-                  </div>
+                </div>
+                <div class="flex items-center space-x-2">
+                  <hr class="w-[30px] border-2 border-tangerine">
+                  <p class="font-futura text-white text-3xl">HON. PAULA INGABIRE</p>
                 </div>
               </div>
             </div>
@@ -382,7 +389,7 @@
                 <div class="w-full md:w-2/3 lg:w-3/4">
                   <p class="text-white font-gramatika text-base md:text-lg lg:text-2xl">
                     The largest in-person technology event in Rwanda designed to ignite & inspire innovation,
-                    Hanga Pitch Fest is returning for its fifth edition.
+                    Hanga Pitch Fest is returning for its sixth edition.
                   </p>
                 </div>
               </Transition>
@@ -629,10 +636,11 @@ export default {
       blogs: [], // To store all blogs from Contentful
       selectedCategory: 'all', // Default selected category
       showVideo: false,
+      activeSpeaker: null,
 
 
       heroText: [
-        'CELEBRATING 5 YEARS',
+        'CELEBRATING 6 YEARS',
         'OF IGNITING INNOVATION',
         'IN RWANDA'
       ],

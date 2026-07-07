@@ -1,6 +1,4 @@
 const { defineConfig } = require('@vue/cli-service')
-const PrerenderSPAPlugin = require('prerender-spa-plugin');
-const path = require('path');
 module.exports = defineConfig({
   transpileDependencies: true,
 
@@ -54,4 +52,3 @@ module.exports = defineConfig({
       }}
 
 })
-

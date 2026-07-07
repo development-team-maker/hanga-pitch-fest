@@ -85,7 +85,7 @@
       </div>
       <!-- Bottom Section -->
       <div class="mt-4 p-4 -ml-8 md:p-8 text-xs text-gray-400 font-gramatika text-center md:text-left">
-        <p class="font-gramatika text-base md:text-lg"> © 2025 Hanga PitchFest. Celebrating 5 Years of Innovation. All Rights Reserved.</p>
+        <p class="font-gramatika text-base md:text-lg"> © 2026 Hanga PitchFest. Celebrating 6 Years of Innovation. All Rights Reserved.</p>
       </div>
     </div>
   </footer>

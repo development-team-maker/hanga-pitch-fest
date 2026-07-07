@@ -60,7 +60,7 @@ export default {
         },
         {
           question: "What are the application deadlines?",
-          answer: "The application process is open from August 30 - September 30, 2024.",
+          answer: "The application process is open from June 30th to July 31st.",
           isOpen: false,
         },
         {
@@ -75,12 +75,6 @@ export default {
             "Only startups with tech-enabled solutions (hardware or software) or with the potential to scale through technology are allowed to apply.",
           isOpen: false,
         },
-        {
-          question: "How will the winners be selected?",
-          answer: 
-          "During the first round of evaluation, the top startups will be shortlisted by judges drawn from the startup and investor community scoring the startups based on a number of criteria.\n\n The second round of evaluation will involve physical pitching sessions to a round of judges in 5 locations around Rwanda.\n\n The top candidates will then be invited for a Bootcamp in Kigali whereby the top 5 companies will then be selected to pitch at a venue that will be communicated later.",
-          isOpen: false,
-        },       
         {
           question: "Can I apply if I have an idea for a startup?",
           answer: "Unfortunately the minimum criteria for startups is to have a working/developed prototype and not just an idea.",
@@ -103,7 +97,7 @@ export default {
         },
         {
           question: "What is the Bootcamp, and who should attend from the team?",
-          answer: "The Bootcamp is a week-long entrepreneurship training for the Top 25 startups. The individual that applied on behalf of the team should attend the Bootcamp",
+          answer: "The Bootcamp starts with the Top 45 startups, who complete 6 weeks of entrepreneurship training. After eliminations, the Top 25 continue for 5 weeks, then the Top 10 complete a final 1-week sprint. The individual who applied on behalf of the team should attend the Bootcamp.",
           isOpen: false,
         },
       ],
