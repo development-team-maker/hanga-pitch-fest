@@ -8,51 +8,43 @@
         <NavBar class="absolute top-0 left-0 w-full" />
 
         <div
-          class="font-futura absolute text-white text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl top-1/3 left-4 sm:left-8 md:left-12 lg:left-16 xl:left-20 xl:top-1/4 text-center sm:text-left">
+          class="font-futura absolute text-white text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl top-[30%] left-1/2 w-full -translate-x-1/2 px-4 sm:top-1/3 sm:left-8 sm:w-auto sm:translate-x-0 sm:px-0 md:left-12 lg:left-16 xl:left-20 xl:top-1/4 text-center sm:text-left">
           <h1 v-for="(line, index) in heroText" :key="index" class="hero-text"
             :style="{ animationDelay: `${index * 0.8}s` }">
             {{ line }}
           </h1>
         </div>
 
-        <div class="absolute top-2/3 left-4 sm:left-12 lg:left-20 xl:left-26">
-          <div class="flex flex-col sm:flex-row sm:space-x-6 space-y-4 sm:space-y-0">
-            <!-- <button
+        <div class="absolute top-2/3 left-1/2 w-full -translate-x-1/2 px-4 sm:left-12 sm:w-auto sm:translate-x-0 sm:px-0 lg:left-20 xl:left-26">
+          <div class="flex flex-col items-center sm:flex-row sm:items-start sm:space-x-6 space-y-4 sm:space-y-0">
+             <button
               class="hero-button p-3 px-6 font-gramatika bg-white text-black font-semibold hover:bg-tangerine hover:text-white transition-all duration-300">
-              <a href="https://hanga.acceleratorapp.co/application/new?program=hanga-pitchfest-2025"
+              <a href="https://hanga.acceleratorapp.co/apply/program/hanga-pitchfest-2026"
                 target="_blank">Apply Now</a>
-            </button> -->
+            </button> 
             <button @click="showVideo = true"
               class="hero-button p-3 px-6 mt-8 font-gramatika border text-white font-semibold hover:bg-tangerine hover:text-white flex items-center space-x-2 transition-all duration-300">
-              <span>Why Hanga Pitchfest ?</span>
+              <span>Impact Video</span>
               <i class="fa fa-play-circle" aria-hidden="true"></i>
             </button>
 
           </div>
-          <img src="../assets/gvticons.svg" class="mt-8 max-w-full xl:mt-12 hero-image " alt="Government Icons">
-
-          <!-- Video Modal -->
-          <div v-if="showVideo" class="fixed inset-0  bg-black bg-opacity-80 z-50 flex items-center justify-center ">
-            <div class="relative p-6 ">
-              <!-- Close button -->
-              <button @click="showVideo = false" class="absolute  top-2 right-10 lg:-right-4 text-white ">
-                <i class="fa fa-times text-white fa-2x" aria-hidden="true"></i>
-              </button>
-
-
-              <video controls
-                class="w-[90vw] sm:w-[80vw] lg:w-[70vw] max-w-[1200px] h-[50vh] sm:h-[45vw] max-h-[675px] rounded">
-                <source src="/assets/output.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-
-            </div>
-          </div>
-
-
-
+          <img src="../assets/gvticons.svg" class="mt-8 mx-auto w-40 max-w-full sm:mx-0 sm:w-auto xl:mt-12 hero-image " alt="Government Icons">
 
         </div>
+      </div>
+
+      <!-- Video Modal -->
+      <div v-if="showVideo" class="fixed inset-0 z-[9999] flex h-screen w-screen items-center justify-center bg-black">
+        <!-- Close button -->
+        <button @click="showVideo = false" class="fixed right-4 top-4 z-[10000] text-white">
+          <i class="fa fa-times text-white fa-2x" aria-hidden="true"></i>
+        </button>
+
+        <video controls autoplay class="w-screen max-h-[80vh] bg-black object-cover sm:h-screen sm:max-h-none">
+          <source src="/assets/output.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
       </div>
 
       <div class="w-full bg-white lg:ml-16 sm:ml-0">
@@ -396,13 +388,13 @@
 
               <div class="w-full md:w-1/3 lg:w-1/4 flex justify-start md:justify-end">
                 <Transition appear name="slide-right">
-                  <router-link to="/about-us">
+            
                     <button
                       class="font-gramatika text-white text-xl border rounded-full px-8 py-2 hover:bg-tangerine transition duration-300">
-                      <a href="">
-                        Learn More</a>
+                      <a href="https://hanga.acceleratorapp.co/apply/program/hanga-pitchfest-2026" target="_blank">
+                        Apply Today</a>
                     </button>
-                  </router-link>
+                 
                 </Transition>
               </div>
 

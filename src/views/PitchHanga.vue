@@ -122,19 +122,22 @@
             <p class="text-2xl md:text-6xl font-futura text-navy">THE JOURNEY: PHASE <br> BREAKDOWN</p>
 
             <div class="relative w-full pt-12 lg:pt-32">
+              <div class="pointer-events-none absolute left-8 top-40 z-0 hidden w-full lg:block">
+                <img src="../assets/Subtract.svg" class="w-full h-auto" alt="">
+              </div>
+
               <div
-                class="flex flex-col lg:flex-row lg:justify-between mb-20 space-y-16 lg:space-y-0 lg:space-x-8">
+                class="relative z-10 flex flex-col lg:flex-row lg:justify-between mb-20 space-y-16 lg:space-y-0 lg:space-x-8">
                 <!-- Phase 1 -->
                 <div class="w-full lg:w-1/3 space-y-4 relative pt-20">
                   <img src="../assets/one.svg" class="absolute top-0 left-0 h-16 w-16">
                   <p class="font-futura text-4xl text-navy">TOP 45 STARTUPS</p>
                   <p class="font-gramatika text-lg text-darkGray">
-                    The program kicks off with the
-                    <span class="text-tangerine font-bold">Call for Applications from June 30th to July 31st</span>,
-                    followed by the
-                    <span class="text-tangerine font-bold">Top 45 Selection and Bootcamp from 3rd August to 24th September</span>,
-                    and concludes with
-                    <span class="text-tangerine font-bold">Selection and Pitching from 25th to 28th September</span>.
+                    The program begins with an open
+                    <span class="text-tangerine font-bold">call for applications</span>,
+                    followed by
+                    <span class="text-tangerine font-bold">selection of the top 45 startups and an intensive bootcamp</span>.
+                    This phase helps teams sharpen their ideas, strengthen their pitch, and prepare for evaluation.
                   </p>
                 </div>
 
@@ -145,8 +148,9 @@
                   <p class="font-gramatika text-lg text-darkGray">
                     The journey continues with the
                     <span class="text-tangerine font-bold">Top 25 Announcement</span>,
-                    leading into the
-                    <span class="text-tangerine font-bold">Top 25 Sprint from 30th September to 28th October</span>.
+                    leading into a focused
+                    <span class="text-tangerine font-bold">Top 25 Sprint</span>
+                    where selected startups refine their business models, receive tailored support, and build stronger cases for growth.
                   </p>
                 </div>
 
@@ -159,8 +163,8 @@
                       <p class="font-futura text-4xl text-navy">TOP 10 STARTUPS</p>
                       <p class="font-gramatika text-lg text-darkGray">
                         The program advances with the
-                        <span class="text-tangerine font-bold">Top 10 Final Sprint from 29th October to 6th November</span>,
-                        where startups gain advanced strategies to scale their ventures and prepare for the finals.
+                        <span class="text-tangerine font-bold">Top 10 Final Sprint</span>,
+                        where high-potential startups deepen their strategy, improve investor readiness, and prepare for the final stage.
                       </p>
 
                     </div>
@@ -174,19 +178,16 @@
                       <p class="font-futura text-4xl text-navy">FINAL PITCHING</p>
                       <p class="font-gramatika text-lg text-darkGray">
                         The journey concludes with the
-                        <span class="text-tangerine font-bold">Top 5 Finalists Announcement on 9th November</span>,
-                        leading to the grand
-                        <span class="text-tangerine font-bold">Final Pitching and Awarding Ceremony from 19th to 20th November</span>.
+                        <span class="text-tangerine font-bold">Top 5 Finalists Announcement</span>,
+                        followed by the grand
+                        <span class="text-tangerine font-bold">Final Pitching and Awarding Ceremony</span>
+                        where finalists present their ventures and winners are recognized.
                       </p>
 
 
                     </div>
                   </div>
                 </div>
-              </div>
-
-              <div class="hidden lg:block relative -top-12 left-8 w-full">
-                <img src="../assets/Subtract.svg" class="w-full h-auto">
               </div>
             </div>
           </div>
@@ -290,13 +291,14 @@
                 ecosystem collaboration, and real investor engagement, this is more than a pitch. It is a journey toward
                 real growth. <br> <br> Let’s build the future, together.
               </p>
-              <router-link to="/contact">
+              
                 <button
-                  class="mt-6 py-4 px-4 lg:px-8 font-gramatika bg-tangerine text-white font-semibold hover:bg-tangerine-dark transition-all"
+                  class="mt-6 py-4 px-6 lg:px-8 font-gramatika bg-tangerine text-white font-semibold hover:bg-tangerine-dark transition-all"
                   ref="button">
-                  Stay Tuned <i class="fa fa-chevron-right ml-2" aria-hidden="true"></i>
+                <a href="https://hanga.acceleratorapp.co/apply/program/hanga-pitchfest-2026" target="_blank">Apply Now</a>
                 </button>
-              </router-link>
+              
+
             </div>
           </transition>
         </div>

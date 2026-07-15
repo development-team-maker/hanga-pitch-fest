@@ -26,11 +26,11 @@
           <li><router-link to="/" class="text-white block hover:text-gray-300" @click="toggleMenu">Hanga Pitch</router-link></li>
           <!-- <li><router-link to="/cohort" class="text-white block hover:text-gray-300" @click="toggleMenu">Our 2024 cohort</router-link></li> -->
           <li><router-link to="/srh-faq" class="text-white block hover:text-gray-300" @click="toggleMenu">FAQ</router-link></li>
-          <!-- <li>  <button
+          <li>  <button
             :class="[navBg?'text-white':'text-navy',' font-gramatika text-white text-md font-semibold ']">
-            <a href="https://hanga.acceleratorapp.co/application/new?program=hanga-pitchfest-" target="_blank"  >Apply Now</a>
+            <a href="https://hanga.acceleratorapp.co/apply/program/hanga-pitchfest-2026" target="_blank"  >Apply Now</a>
           </button>
-            </li> -->
+            </li>
         </ul>
       </div>
     </transition>
@@ -53,10 +53,10 @@
         <li  :class="navBg ? 'text-white' : 'text-navy font-gramatika font-semibold underline-animation'">
           <router-link to="/srh-faq">FAQ</router-link>
         </li> 
-        <!-- <button
+        <button
         :class="[navBg?'text-white':'text-navy','mr-4 p-4 px-6 font-gramatika text-navy text-md font-semibold ']">
-        <a href="https://hanga.acceleratorapp.co/application/new?program=hanga-pitchfest-" target="_blank"  >Apply Now</a>
-      </button> -->
+        <a href="https://hanga.acceleratorapp.co/apply/program/hanga-pitchfest-2026" target="_blank"  >Apply Now</a>
+      </button> 
         
       </ul>
   </div>
