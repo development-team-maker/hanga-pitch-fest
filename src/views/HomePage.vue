@@ -19,9 +19,9 @@
           <div class="flex flex-col items-center sm:flex-row sm:items-start sm:space-x-6 space-y-4 sm:space-y-0">
              <button
               class="hero-button p-3 px-6 font-gramatika bg-white text-black font-semibold hover:bg-tangerine hover:text-white transition-all duration-300">
-              <a href="https://hanga.acceleratorapp.co/apply/program/hanga-pitchfest-2026"
-                target="_blank">Apply Now</a>
-            </button> 
+              <a href="https://qtems.qtsoftwareltd.com/p/EMS-EVT-ORG-qt-global-software-ltd-hanga-pitchfest-2026-registrat-other-8185c4e5c2c447629c0d80cc98c699fa-54249"
+                target="_blank" rel="noopener noreferrer">Apply for event</a>
+            </button>
             <button @click="showVideo = true"
               class="hero-button p-3 px-6 mt-8 font-gramatika border text-white font-semibold hover:bg-tangerine hover:text-white flex items-center space-x-2 transition-all duration-300">
               <span>Impact Video</span>
@@ -385,16 +385,13 @@
                   </p>
                 </div>
               </Transition>
-
               <div class="w-full md:w-1/3 lg:w-1/4 flex justify-start md:justify-end">
                 <Transition appear name="slide-right">
-            
-                    <button
-                      class="font-gramatika text-white text-xl border rounded-full px-8 py-2 hover:bg-tangerine transition duration-300">
-                      <a href="https://hanga.acceleratorapp.co/apply/program/hanga-pitchfest-2026" target="_blank">
-                        Apply Today</a>
-                    </button>
-                 
+                  <button
+                    class="font-gramatika text-white text-xl border rounded-full px-8 py-2 hover:bg-tangerine transition duration-300">
+                    <a href="https://qtems.qtsoftwareltd.com/p/EMS-EVT-ORG-qt-global-software-ltd-hanga-pitchfest-2026-registrat-other-8185c4e5c2c447629c0d80cc98c699fa-54249" target="_blank" rel="noopener noreferrer">
+                      Apply for event</a>
+                  </button>
                 </Transition>
               </div>
 
