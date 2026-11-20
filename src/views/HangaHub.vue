@@ -18,12 +18,14 @@
             Creating opportunities for startups.
           </p>
           <div class="flex justify-center lg:justify-start">
+            <!-- Applications are closed for now. Re-enable this link next year:
             <a href="https://hanga.acceleratorapp.co/application/new?program=hanga-pitchfest-" class="inline-block">
               <button
                 class="px-6 py-3 font-gramatika bg-jade text-white shadow-md hover:bg-green-600 transition-colors">
                 Start Your Application
               </button>
             </a>
+            -->
           </div>
         </div>
       </div>
