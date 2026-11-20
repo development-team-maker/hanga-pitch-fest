@@ -6,6 +6,7 @@ module.exports = defineConfig({
     const imgRule = config.module.rule('images');
 
     imgRule.use('image-webpack-loader').loader('image-webpack-loader').options({
+      disable: process.env.NODE_ENV !== 'production',
       mozjpeg: {
         progressive: true,
         quality: 75,

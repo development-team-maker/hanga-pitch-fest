@@ -291,11 +291,10 @@
                 ecosystem collaboration, and real investor engagement, this is more than a pitch. It is a journey toward
                 real growth. <br> <br> Let’s build the future, together.
               </p>
-              
-                <button
+              <button
                   class="mt-6 py-4 px-6 lg:px-8 font-gramatika bg-tangerine text-white font-semibold hover:bg-tangerine-dark transition-all"
                   ref="button">
-                <a href="https://hanga.acceleratorapp.co/apply/program/hanga-pitchfest-2026" target="_blank">Apply Now</a>
+                <a href="https://qtems.qtsoftwareltd.com/p/EMS-EVT-ORG-qt-global-software-ltd-hanga-pitchfest-2026-registrat-other-8185c4e5c2c447629c0d80cc98c699fa-54249" target="_blank" rel="noopener noreferrer">Apply for event</a>
                 </button>
               
 
